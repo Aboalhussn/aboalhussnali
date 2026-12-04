@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="منظومة بدربي: تطبيقان وخادم واحد">
+<title>منظومة بدربي: تطبيقان وخادم واحد</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1280" height="800" fill="#0A1222"/>
+<text x="1232.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">بدربي · خريطة النظام</text>
+<text x="1232.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">منظومة بدربي: تطبيقان وخادم واحد</text>
+<text x="1232.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">من يستخدم كل واجهة، وكيف ترتبط ببعضها</text>
+<rect x="892.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="rtl">تطبيق المسافر</text>
+<text x="1062.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">«بدربي» · تطبيق Flutter لأجهزة Android و iOS</text>
+<rect x="916.0" y="252.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="283.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">البحث بالمسار والتاريخ</text>
+<rect x="916.0" y="318.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="349.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار الرحلة والمقاعد</text>
+<rect x="916.0" y="384.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="415.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تذكرة برمز QR</text>
+<rect x="916.0" y="450.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="481.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">حالة الرحلة وتتبّعها</text>
+<rect x="916.0" y="516.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="547.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">قائمة الفنادق</text>
+<rect x="476.0" y="200.0" width="328" height="190" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="256.1" font-size="21" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الخادم (Backend)</text>
+<text x="640.0" y="284.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Flask API</text>
+<text x="640.0" y="306.5" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL · Redis</text>
+<text x="640.0" y="328.3" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأدوار: مسافر، كابتن،</text>
+<text x="640.0" y="350.0" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">مكتب، سائق مكتب، إدارة</text>
+<rect x="476.0" y="470.0" width="328" height="112" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="518.6" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">لوحة الإدارة (ويب)</text>
+<text x="640.0" y="546.4" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">React · تخطيط موقع بقائمة جانبية</text>
+<rect x="48.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="rtl">تطبيق الشركاء</text>
+<text x="218.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">«كابتن بدربي» · تطبيق واحد لثلاثة أدوار</text>
+<rect x="72.0" y="252.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="286.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الكباتن (السائقون)</text>
+<text x="218.0" y="313.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">موافقة الإدارة قبل أول رحلة</text>
+<text x="218.0" y="333.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رحلة فعّالة واحدة في كل مرة</text>
+<rect x="72.0" y="368.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="402.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مكاتب السفر والحملات</text>
+<text x="218.0" y="429.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">عدّة رحلات في الوقت نفسه</text>
+<text x="218.0" y="449.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأسطول وسائقو المكتب</text>
+<rect x="72.0" y="484.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="518.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الإدارة</text>
+<text x="218.0" y="545.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تخطيط الموقع على iPad والحاسوب</text>
+<text x="218.0" y="565.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تخطيط التطبيق على الهاتف</text>
+<path d="M 892.0 295.0 L 804.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<path d="M 476.0 295.0 L 388.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<path d="M 640.0 390.0 L 640.0 470.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<rect x="824.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="848.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="408.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="432.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="892.0" y="672.0" width="340" height="92" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="1062.0" y="710.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الفنادق · المرحلة الأولى</text>
+<text x="1062.0" y="737.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بدون حجز داخل التطبيق</text>
+<path d="M 1062.0 600.0 L 1062.0 670.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arr)"/>
+<rect x="985.1" y="622.5" width="153.74000000000004" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1062.0" y="640.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">احجز ← واتساب / اتصال</text>
+<rect x="48.0" y="672.0" width="756" height="92" rx="14" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="426.0" y="706.0" font-size="16" font-weight="600" fill="#F5B83D" text-anchor="middle" direction="rtl">قواعد الإطلاق</text>
+<text x="426.0" y="738.0" font-size="15" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الدفع نقداً فقط · الكباتن والمكاتب يدفعون اشتراكاً تحدّده الإدارة لتشغيل الرحلات</text>
+</svg>

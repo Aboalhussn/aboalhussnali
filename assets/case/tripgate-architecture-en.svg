@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="TripGate: five surfaces, one multi-tenant API">
+<title>TripGate: five surfaces, one multi-tenant API</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="800" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">TRIPGATE · ARCHITECTURE</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">TripGate: five surfaces, one multi-tenant API</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Every agency is a tenant; its data is isolated by CompanyId</text>
+<rect x="40.0" y="160.0" width="790" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="60.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="ltr" unicode-bidi="embed">Public (no login)</text>
+<rect x="860.0" y="160.0" width="500" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="880.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="ltr" unicode-bidi="embed">Signed in (JWT)</text>
+<rect x="60.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="179.0" y="273.0" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Marketing site</text>
+<text x="179.0" y="300.2" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Plans + free trial</text>
+<rect x="316.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="435.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Marketplace</text>
+<text x="435.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">tripgate.com</text>
+<text x="435.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">All agencies' trips</text>
+<rect x="572.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="691.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agency page</text>
+<text x="691.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">/a/&lt;slug&gt;</text>
+<text x="691.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Only that agency's trips</text>
+<rect x="880.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="990.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agency dashboard</text>
+<text x="990.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trips, bookings,</text>
+<text x="990.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">team, reports</text>
+<rect x="1120.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1230.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Super admin</text>
+<text x="1230.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agencies, plans,</text>
+<text x="1230.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">subscriptions</text>
+<rect x="40.0" y="420.0" width="1320" height="64" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="458.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">React frontend · RTL-first design system</text>
+<path d="M 179.0 370.0 L 179.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 435.0 370.0 L 435.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 691.0 370.0 L 691.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 990.0 370.0 L 990.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 1230.0 370.0 L 1230.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="330.0" y="540.0" width="740" height="120" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="582.5" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">ASP.NET Core Minimal API (C#)</text>
+<text x="700.0" y="610.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">JWT auth (BCrypt passwords, role claims) · EF Core</text>
+<text x="700.0" y="632.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Global query filter: every query scoped to the caller's CompanyId</text>
+<path d="M 700.0 484.0 L 700.0 538.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<rect x="708.0" y="498.0" width="104.03999999999999" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="760.0" y="515.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">HTTPS / JSON</text>
+<rect x="500.0" y="708.0" width="400" height="70" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="736.4" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL</text>
+<text x="700.0" y="763.0" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Shared schema, rows tagged by CompanyId</text>
+<path d="M 700.0 660.0 L 700.0 706.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+</svg>

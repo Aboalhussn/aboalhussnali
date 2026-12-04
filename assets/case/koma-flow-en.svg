@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 440" width="1360" height="440" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Koma: core shopping flow">
+<title>Koma: core shopping flow</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1360" height="440" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">KOMA · USER FLOW</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Koma: core shopping flow</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">The five screens the prototype connects</text>
+<rect x="30.0" y="200.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="140.0" y="252.4" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Browse</text>
+<text x="140.0" y="280.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Categories +</text>
+<text x="140.0" y="302.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">latest products</text>
+<circle cx="52.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="52.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 254.0 270.0 L 294.0 270.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="300.0" y="200.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="410.0" y="252.4" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Product</text>
+<text x="410.0" y="280.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Photos, price,</text>
+<text x="410.0" y="302.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">add to cart</text>
+<circle cx="322.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="322.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 524.0 270.0 L 564.0 270.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="570.0" y="200.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="680.0" y="252.4" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Cart</text>
+<text x="680.0" y="280.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Items and</text>
+<text x="680.0" y="302.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">quantities</text>
+<circle cx="592.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="592.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 794.0 270.0 L 834.0 270.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="840.0" y="200.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="950.0" y="252.4" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Checkout</text>
+<text x="950.0" y="280.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Delivery details</text>
+<text x="950.0" y="302.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">and confirm</text>
+<circle cx="862.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="862.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 1064.0 270.0 L 1104.0 270.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="1110.0" y="200.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1220.0" y="252.4" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Order tracking</text>
+<text x="1220.0" y="280.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Status in the</text>
+<text x="1220.0" y="302.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Orders tab</text>
+<circle cx="1132.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1132.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<text x="680.0" y="400.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Designed as an interactive Figma prototype with reusable components</text>
+</svg>

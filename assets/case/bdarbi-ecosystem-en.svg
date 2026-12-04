@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Bdarbi ecosystem: two apps, one backend">
+<title>Bdarbi ecosystem: two apps, one backend</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1280" height="800" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">BDARBI · SYSTEM MAP</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Bdarbi ecosystem: two apps, one backend</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Who uses which surface, and how they connect</text>
+<rect x="48.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Passenger app</text>
+<text x="218.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">«Bdarbi» · Flutter · Android &amp; iOS</text>
+<rect x="72.0" y="252.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="283.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Search route + date</text>
+<rect x="72.0" y="318.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="349.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pick a trip and seats</text>
+<rect x="72.0" y="384.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="415.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Ticket with QR code</text>
+<rect x="72.0" y="450.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="481.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trip status &amp; tracking</text>
+<rect x="72.0" y="516.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="547.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Hotels list</text>
+<rect x="476.0" y="200.0" width="328" height="190" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="256.1" font-size="21" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Backend</text>
+<text x="640.0" y="284.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Flask API</text>
+<text x="640.0" y="306.5" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL · Redis</text>
+<text x="640.0" y="328.3" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Roles: passenger, captain,</text>
+<text x="640.0" y="350.0" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">office, office driver, admin</text>
+<rect x="476.0" y="470.0" width="328" height="112" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="518.6" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Admin dashboard (web)</text>
+<text x="640.0" y="546.4" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">React · sidebar website layout</text>
+<rect x="892.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Partner app</text>
+<text x="1062.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">«Captain Bdarbi» · one app, 3 roles</text>
+<rect x="916.0" y="252.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="286.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Captains (drivers)</text>
+<text x="1062.0" y="313.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Approval before first trip</text>
+<text x="1062.0" y="333.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">One active trip at a time</text>
+<rect x="916.0" y="368.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="402.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Tourism &amp; campaign offices</text>
+<text x="1062.0" y="429.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Several trips at once</text>
+<text x="1062.0" y="449.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Fleet and office drivers</text>
+<rect x="916.0" y="484.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="518.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Admin</text>
+<text x="1062.0" y="545.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Website layout on iPad / desktop</text>
+<text x="1062.0" y="565.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">App layout on phone</text>
+<path d="M 388.0 295.0 L 476.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<path d="M 804.0 295.0 L 892.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<path d="M 640.0 390.0 L 640.0 470.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<rect x="408.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="432.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="824.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="848.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="48.0" y="672.0" width="340" height="92" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="218.0" y="710.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Hotels · phase 1</text>
+<text x="218.0" y="737.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">No in-app booking</text>
+<path d="M 218.0 600.0 L 218.0 670.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arr)"/>
+<rect x="135.0" y="622.5" width="166.08999999999997" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="218.0" y="640.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Book → WhatsApp / call</text>
+<rect x="476.0" y="672.0" width="756" height="92" rx="14" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="854.0" y="706.0" font-size="16" font-weight="600" fill="#F5B83D" text-anchor="middle" direction="ltr" unicode-bidi="embed">Launch rules</text>
+<text x="854.0" y="738.0" font-size="15" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Cash-only payments · captains &amp; offices pay an admin-set subscription to run trips</text>
+</svg>

@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TripGate: منصة واحدة لشركات السفر العراقية — دراسة حالة | أبو الحسن علي</title>
+<script>(function(){var d=document.documentElement,l='ar';try{var q=new URLSearchParams(location.search).get('lang');l=q||localStorage.getItem('aa-lang')||'ar';if(q)localStorage.setItem('aa-lang',q)}catch(e){}if(l!=='en')l='ar';d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('anim')})();window.__TITLES={"ar": "TripGate: منصة واحدة لشركات السفر العراقية — دراسة حالة | أبو الحسن علي", "en": "TripGate: one platform for Iraqi travel agencies — Case study | Abo Alhussn Ali"};</script>
+<meta name="description" content="منصة SaaS متعددة المستأجرين تنقل الرحلات والحجوزات من رسائل إنستغرام والجداول إلى سوق رحلات وصفحات للشركات ولوحة تحكم. A multi-tenant SaaS that moves trips and bookings out of Instagram DMs and spreadsheets into a marketplace, agency pages and a dashboard.">
+<meta name="author" content="Abo Alhussn Ali">
+<meta name="theme-color" content="#03060D">
+<link rel="canonical" href="https://aboalhussnali.vercel.app/work/tripgate">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Abo Alhussn Ali — أبو الحسن علي">
+<meta property="og:title" content="TripGate: one platform for Iraqi travel agencies — Case study | Abo Alhussn Ali">
+<meta property="og:description" content="A multi-tenant SaaS that moves trips and bookings out of Instagram DMs and spreadsheets into a marketplace, agency pages and a dashboard.">
+<meta property="og:url" content="https://aboalhussnali.vercel.app/work/tripgate">
+<meta property="og:image" content="https://aboalhussnali.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abo Alhussn Ali — Product &amp; UI/UX Designer">
+<meta property="og:locale" content="ar_IQ">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TripGate: one platform for Iraqi travel agencies — Case study | Abo Alhussn Ali">
+<meta name="twitter:description" content="A multi-tenant SaaS that moves trips and bookings out of Instagram DMs and spreadsheets into a marketplace, agency pages and a dashboard.">
+<meta name="twitter:image" content="https://aboalhussnali.vercel.app/assets/og-image.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="../assets/fonts/readex-pro-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-digits-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="case-page">
+<div class="pre" aria-hidden="true">
+  <div class="pre-in">
+    <svg viewBox="0 0 867 1272" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(0,1272) scale(0.1,-0.1)"><path pathLength="1" d="M7092 12116 c-331 -68 -605 -126 -608 -128 -5 -6 111 -277 124 -289
+6 -7 1240 235 1249 245 2 2 -27 69 -64 150 -45 96 -73 146 -83 145 -8 0 -286
+-56 -618 -123z M6590 11206 l-685 -113 0 -94 c2 -300 204 -474 611 -526 l131
+-17 429 57 c236 32 435 58 442 57 10 0 12 -52 10 -259 -3 -245 -4 -261 -24
+-288 -11 -15 -32 -34 -45 -40 -19 -10 -630 -13 -2866 -13 l-2843 0 0 -835 0
+-835 2653 0 c1680 0 2700 4 2784 10 217 17 380 75 523 187 172 134 311 380
+378 668 86 366 125 916 88 1233 -19 164 -59 333 -105 443 -74 177 -205 324
+-354 397 -114 57 -182 73 -322 77 -115 4 -151 -1 -805 -109z M1773 5701 l-153
+-86 0 -156 c0 -189 11 -236 74 -306 82 -91 198 -134 300 -113 109 22 197 86
+244 175 25 48 27 59 30 225 l3 175 -160 88 c-88 48 -166 87 -173 86 -7 -1 -82
+-40 -165 -88z M5400 5701 l-155 -88 -3 -104 c-4 -129 11 -246 38 -299 30 -59
+85 -109 159 -143 91 -43 172 -43 263 0 85 40 131 82 165 151 27 56 28 61 28
+227 l0 169 -155 87 c-85 48 -162 88 -170 88 -8 0 -85 -40 -170 -88z M1918
+4386 c-211 -354 -229 -388 -254 -487 -37 -139 -32 -173 155 -1164 94 -500 175
+-929 180 -952 l8 -43 -765 -597 -766 -598 834 -3 c459 -1 837 1 842 6 4 4 34
+68 67 142 126 288 225 655 256 948 l7 62 541 0 c305 0 581 5 632 10 112 13
+262 63 337 114 105 69 189 181 233 311 43 128 45 171 45 1203 0 540 -3 982 -6
+982 -17 0 -174 -44 -236 -66 -203 -73 -333 -172 -393 -301 -24 -50 -25 -59
+-25 -268 0 -242 -6 -271 -62 -302 -31 -17 -70 -18 -573 -18 l-539 0 -28 150
+c-38 208 -102 497 -154 705 -44 177 -130 490 -136 495 -2 2 -92 -146 -200
+-329z M5553 4397 c-106 -177 -206 -351 -222 -387 -42 -90 -65 -207 -58 -300 3
+-41 85 -497 182 -1013 97 -516 175 -945 173 -952 -2 -7 -259 -212 -573 -457
+-495 -385 -941 -733 -954 -744 -2 -2 374 -4 836 -4 l840 0 42 90 c91 197 176
+446 231 685 18 76 59 334 60 372 0 9 150 13 603 16 578 4 605 5 682 25 103 28
+228 90 288 142 62 55 134 165 165 253 51 146 52 177 52 1225 0 534 -3 972 -6
+972 -14 0 -135 -33 -209 -57 -196 -63 -355 -176 -414 -295 l-31 -61 0 -220 c0
+-244 -5 -268 -63 -302 -31 -19 -54 -20 -572 -20 l-540 0 -23 120 c-38 200
+-111 541 -153 710 -38 150 -138 517 -143 522 -1 1 -88 -143 -193 -320z M3368
+1142 l-158 -87 0 -156 c0 -110 4 -170 15 -206 21 -70 89 -144 170 -184 59 -29
+70 -31 147 -28 102 5 179 39 242 110 64 71 76 121 76 308 l0 156 -159 88 c-87
+48 -162 87 -167 87 -5 0 -80 -39 -166 -88z M6992 1142 l-153 -87 3 -180 c3
+-162 5 -184 25 -220 32 -61 90 -114 157 -146 51 -24 74 -29 137 -29 67 0 85 4
+147 35 77 39 124 85 156 154 18 40 21 68 24 216 l3 170 -161 88 c-88 48 -166
+87 -173 86 -7 0 -81 -39 -165 -87z"/></g></svg>
+    <div class="pre-count"><span id="preN">0</span><small>%</small></div>
+    <div class="pre-bar"><i></i></div>
+  </div>
+</div>
+<script>(function(){var r=document.documentElement;if(!r.classList.contains('anim'))return;var n=document.getElementById('preN'),t0=performance.now();function e(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}(function f(t){var k=Math.min(1,(t-t0)/1200);n.textContent=Math.round(e(k)*100);if(k<1)requestAnimationFrame(f)})(t0)})();</script>
+<a class="skip" href="#main"><span class="ar" lang="ar">تخطّى للمحتوى</span><span class="en" lang="en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../"><svg viewBox="0 0 867 1272" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g transform="translate(0,1272) scale(0.1,-0.1)" fill="currentColor"><path d="M7092 12116 c-331 -68 -605 -126 -608 -128 -5 -6 111 -277 124 -289
+6 -7 1240 235 1249 245 2 2 -27 69 -64 150 -45 96 -73 146 -83 145 -8 0 -286
+-56 -618 -123z M6590 11206 l-685 -113 0 -94 c2 -300 204 -474 611 -526 l131
+-17 429 57 c236 32 435 58 442 57 10 0 12 -52 10 -259 -3 -245 -4 -261 -24
+-288 -11 -15 -32 -34 -45 -40 -19 -10 -630 -13 -2866 -13 l-2843 0 0 -835 0
+-835 2653 0 c1680 0 2700 4 2784 10 217 17 380 75 523 187 172 134 311 380
+378 668 86 366 125 916 88 1233 -19 164 -59 333 -105 443 -74 177 -205 324
+-354 397 -114 57 -182 73 -322 77 -115 4 -151 -1 -805 -109z M1773 5701 l-153
+-86 0 -156 c0 -189 11 -236 74 -306 82 -91 198 -134 300 -113 109 22 197 86
+244 175 25 48 27 59 30 225 l3 175 -160 88 c-88 48 -166 87 -173 86 -7 -1 -82
+-40 -165 -88z M5400 5701 l-155 -88 -3 -104 c-4 -129 11 -246 38 -299 30 -59
+85 -109 159 -143 91 -43 172 -43 263 0 85 40 131 82 165 151 27 56 28 61 28
+227 l0 169 -155 87 c-85 48 -162 88 -170 88 -8 0 -85 -40 -170 -88z M1918
+4386 c-211 -354 -229 -388 -254 -487 -37 -139 -32 -173 155 -1164 94 -500 175
+-929 180 -952 l8 -43 -765 -597 -766 -598 834 -3 c459 -1 837 1 842 6 4 4 34
+68 67 142 126 288 225 655 256 948 l7 62 541 0 c305 0 581 5 632 10 112 13
+262 63 337 114 105 69 189 181 233 311 43 128 45 171 45 1203 0 540 -3 982 -6
+982 -17 0 -174 -44 -236 -66 -203 -73 -333 -172 -393 -301 -24 -50 -25 -59
+-25 -268 0 -242 -6 -271 -62 -302 -31 -17 -70 -18 -573 -18 l-539 0 -28 150
+c-38 208 -102 497 -154 705 -44 177 -130 490 -136 495 -2 2 -92 -146 -200
+-329z M5553 4397 c-106 -177 -206 -351 -222 -387 -42 -90 -65 -207 -58 -300 3
+-41 85 -497 182 -1013 97 -516 175 -945 173 -952 -2 -7 -259 -212 -573 -457
+-495 -385 -941 -733 -954 -744 -2 -2 374 -4 836 -4 l840 0 42 90 c91 197 176
+446 231 685 18 76 59 334 60 372 0 9 150 13 603 16 578 4 605 5 682 25 103 28
+228 90 288 142 62 55 134 165 165 253 51 146 52 177 52 1225 0 534 -3 972 -6
+972 -14 0 -135 -33 -209 -57 -196 -63 -355 -176 -414 -295 l-31 -61 0 -220 c0
+-244 -5 -268 -63 -302 -31 -19 -54 -20 -572 -20 l-540 0 -23 120 c-38 200
+-111 541 -153 710 -38 150 -138 517 -143 522 -1 1 -88 -143 -193 -320z M3368
+1142 l-158 -87 0 -156 c0 -110 4 -170 15 -206 21 -70 89 -144 170 -184 59 -29
+70 -31 147 -28 102 5 179 39 242 110 64 71 76 121 76 308 l0 156 -159 88 c-87
+48 -162 87 -167 87 -5 0 -80 -39 -166 -88z M6992 1142 l-153 -87 3 -180 c3
+-162 5 -184 25 -220 32 -61 90 -114 157 -146 51 -24 74 -29 137 -29 67 0 85 4
+147 35 77 39 124 85 156 154 18 40 21 68 24 216 l3 170 -161 88 c-88 48 -166
+87 -173 86 -7 0 -81 -39 -165 -87z"/></g></svg><span class="ar" lang="ar">أبو الحسن علي</span><span class="en" lang="en">Abo Alhussn Ali</span></a>
+    <nav class="nav" aria-label="القائمة الرئيسية" data-label-ar="القائمة الرئيسية" data-label-en="Main"><a href="../#work"><span class="ar" lang="ar">أعمالي</span><span class="en" lang="en">Work</span></a><a href="../#about"><span class="ar" lang="ar">عني</span><span class="en" lang="en">About</span></a><a href="../#experience"><span class="ar" lang="ar">مسيرتي</span><span class="en" lang="en">Experience</span></a><a href="../#contact"><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></a></nav>
+    <div class="top-r">
+      <button class="lang" id="langBtn" type="button" lang="en" aria-label="Switch to English">EN</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" data-label-ar="القائمة" data-label-en="Menu" aria-label="القائمة"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" data-label-ar="قائمة الموبايل" data-label-en="Mobile menu" aria-label="قائمة الموبايل"><a href="../#work"><span class="ar" lang="ar">أعمالي</span><span class="en" lang="en">Work</span></a><a href="../#about"><span class="ar" lang="ar">عني</span><span class="en" lang="en">About</span></a><a href="../#experience"><span class="ar" lang="ar">مسيرتي</span><span class="en" lang="en">Experience</span></a><a href="../#contact"><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></a></nav>
+<main id="main">
+<div class="wrap">
+<section class="cs-hero" id="top" aria-labelledby="csTitle">
+  <a class="back" href="../#work"><svg class="back-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="ar" lang="ar">رجوع للرئيسية</span><span class="en" lang="en">Back to home</span></a>
+  <p class="kicker" style="margin-top:14px"><span class="ar" lang="ar">دراسة حالة</span><span class="en" lang="en">Case study</span></p>
+  <h1 class="cs-title" id="csTitle"><span class="ar" lang="ar"><bdi dir="ltr">TripGate</bdi>: منصة واحدة لشركات السفر العراقية</span><span class="en" lang="en">TripGate: one platform for Iraqi travel agencies</span></h1>
+  <p class="cs-one ar" lang="ar">منصة <bdi dir="ltr">SaaS</bdi> متعددة المستأجرين تنقل الرحلات والحجوزات من رسائل إنستغرام والجداول إلى سوق رحلات وصفحات للشركات ولوحة تحكم.</p><p class="cs-one en" lang="en">A multi-tenant SaaS that moves trips and bookings out of Instagram DMs and spreadsheets into a marketplace, agency pages and a dashboard.</p>
+  <dl class="cs-meta">
+  <div><dt><span class="ar" lang="ar">دوري</span><span class="en" lang="en">My role</span></dt><dd><span class="ar" lang="ar">تصميم المنتج، <bdi dir="ltr">UI/UX</bdi>، نظام التصميم، <bdi dir="ltr">Frontend</bdi> و <bdi dir="ltr">Backend</bdi></span><span class="en" lang="en">Product design, UI/UX, design system, frontend and backend</span></dd></div>
+  <div><dt><span class="ar" lang="ar">المدة</span><span class="en" lang="en">Timeline</span></dt><dd><bdi>2026</bdi></dd></div>
+  <div><dt><span class="ar" lang="ar">المنصة</span><span class="en" lang="en">Platform</span></dt><dd><bdi dir="ltr">Web (responsive)</bdi></dd></div>
+  <div><dt><span class="ar" lang="ar">الفريق</span><span class="en" lang="en">Team</span></dt><dd><span class="ar" lang="ar">منتج خاص: أقود التصميم والتطوير</span><span class="en" lang="en">Own product: I lead the design and the build</span></dd></div>
+  <div><dt><span class="ar" lang="ar">التقنيات</span><span class="en" lang="en">Stack</span></dt><dd><ul class="chips" role="list"><li class="chip" dir="ltr">React</li><li class="chip" dir="ltr">ASP.NET Core Minimal API</li><li class="chip" dir="ltr">C#</li><li class="chip" dir="ltr">EF Core</li><li class="chip" dir="ltr">PostgreSQL</li><li class="chip" dir="ltr">JWT</li><li class="chip" dir="ltr">BCrypt</li><li class="chip" dir="ltr">Chart.js</li><li class="chip" dir="ltr">Figma</li></ul></dd></div>
+</dl>
+  <div class="cs-links"><a class="ext" href="https://github.com/Aboalhussn/TripGate" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub<span class="sr-only"><span class="ar" lang="ar"> (يفتح بنافذة جديدة)</span><span class="en" lang="en"> (opens in a new tab)</span></span></a></div>
+  <div class="cs-cover"><div class="dev-desk"><img src="../assets/projects/tripgate-1.webp" srcset="../assets/projects/tripgate-1-sm.webp 720w, ../assets/projects/tripgate-1.webp 1440w" sizes="(max-width: 1000px) 92vw, 980px" width="1440" height="900" loading="eager" decoding="async" alt="لوحة الشركة: الإيرادات والحجوزات والعملاء (بيانات تجريبية)" data-alt-ar="لوحة الشركة: الإيرادات والحجوزات والعملاء (بيانات تجريبية)" data-alt-en="Agency dashboard: revenue, bookings and customers (sample data)"></div></div>
+</section>
+<div class="cs-layout">
+  <nav class="toc" aria-labelledby="tocH">
+    <h2 id="tocH"><span class="ar" lang="ar">بهاي الصفحة</span><span class="en" lang="en">On this page</span></h2>
+    <ol><li><a href="#problem"><span class="ar" lang="ar">المشكلة</span><span class="en" lang="en">The problem</span></a></li><li><a href="#users"><span class="ar" lang="ar">لمن صُمّمت</span><span class="en" lang="en">Who it&#x27;s for</span></a></li><li><a href="#constraints"><span class="ar" lang="ar">القيود والافتراضات</span><span class="en" lang="en">Constraints and assumptions</span></a></li><li><a href="#flows"><span class="ar" lang="ar">المسارات الأساسية</span><span class="en" lang="en">Key flows</span></a></li><li><a href="#decisions"><span class="ar" lang="ar">القرارات الأساسية</span><span class="en" lang="en">Key decisions</span></a></li><li><a href="#iterations"><span class="ar" lang="ar">التكرارات</span><span class="en" lang="en">Iterations</span></a></li><li><a href="#design-system"><span class="ar" lang="ar">نظام التصميم</span><span class="en" lang="en">Design system</span></a></li><li><a href="#final"><span class="ar" lang="ar">الواجهة النهائية</span><span class="en" lang="en">Final UI</span></a></li><li><a href="#outcome"><span class="ar" lang="ar">النتيجة</span><span class="en" lang="en">Outcome</span></a></li><li><a href="#next"><span class="ar" lang="ar">الخطوات التالية</span><span class="en" lang="en">Next steps</span></a></li></ol>
+  </nav>
+  <div class="cs-body">
+<section class="cs-sec" id="problem" aria-labelledby="problem-h"><span class="num" aria-hidden="true">01</span><h2 id="problem-h"><span class="ar" lang="ar">المشكلة</span><span class="en" lang="en">The problem</span></h2><div class="prose"><p class="ar" lang="ar">تدير شركات السفر العراقية رحلاتها وحجوزاتها عبر رسائل إنستغرام ومحادثات واتساب والجداول. تضيع الحجوزات بين المحادثات، ولا يوجد مكان مشترك يقارن فيه المسافر رحلات الشركات، ومع ذلك تريد كل شركة صفحة خاصة بها تشاركها.</p><p class="en" lang="en">Iraqi travel agencies run their trips and bookings through Instagram DMs, WhatsApp chats and spreadsheets. Bookings get lost between conversations, there is no shared place where a traveller can compare agencies&#x27; trips, and each agency still wants a page of its own to share.</p></div><div class="prose"><ul class="ar" lang="ar"><li>الشركات: لا توجد قائمة واحدة للحجوزات وحالاتها</li><li>المسافرون: الرحلات موزّعة على حسابات كثيرة</li><li>أصحاب الشركات: لا رؤية للإيرادات أو الرحلات الأكثر طلباً أو أداء الموظفين</li></ul><ul class="en" lang="en"><li>Agencies: no single list of bookings and their status</li><li>Travellers: trips are scattered across many accounts</li><li>Owners: no view of revenue, popular trips or staff performance</li></ul></div></section>
+<section class="cs-sec" id="users" aria-labelledby="users-h"><span class="num" aria-hidden="true">02</span><h2 id="users-h"><span class="ar" lang="ar">لمن صُمّمت</span><span class="en" lang="en">Who it&#x27;s for</span></h2><div class="prose"><p class="ar" lang="ar">تستخدم <bdi dir="ltr">TripGate</bdi> أربع فئات، وكل فئة ترى واجهة مختلفة من البيانات نفسها.</p><p class="en" lang="en">Four groups use TripGate, and each one sees a different surface of the same data.</p></div><div class="prose"><ul class="ar" lang="ar"><li>المسافرون: يتصفّحون السوق أو صفحة الشركة ويرسلون طلب حجز</li><li>موظفو الشركة بأدوار <bdi dir="ltr">Admin</bdi> و <bdi dir="ltr">Manager</bdi> و <bdi dir="ltr">Sales</bdi> و <bdi dir="ltr">Staff</bdi>: يديرون الرحلات ويعالجون الحجوزات</li><li>أصحاب الشركات: يتابعون الإيرادات والحجوزات وأداء الفريق</li><li>السوبر أدمن للمنصة: يدير الشركات والباقات والاشتراكات</li></ul><ul class="en" lang="en"><li>Travellers: browse the marketplace or an agency&#x27;s page and send a booking</li><li>Agency staff, with roles Admin, Manager, Sales and Staff: manage trips and handle bookings</li><li>Agency owners: follow revenue, bookings and team performance</li><li>Platform super-admin: manages agencies, plans and subscriptions</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="TripGate: خمس واجهات و API واحد متعدد المستأجرين">
+<title>TripGate: خمس واجهات و API واحد متعدد المستأجرين</title>
+<defs><marker id="users0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="800" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">TripGate · المعمارية</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">TripGate: خمس واجهات و API واحد متعدد المستأجرين</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">كل شركة سفر مستأجر مستقل، وبياناتها معزولة بـ CompanyId</text>
+<rect x="570.0" y="160.0" width="790" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="1340.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="rtl">عام (بدون تسجيل دخول)</text>
+<rect x="40.0" y="160.0" width="500" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="520.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="rtl">بعد تسجيل الدخول (JWT)</text>
+<rect x="1102.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1221.0" y="273.0" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الموقع التعريفي</text>
+<text x="1221.0" y="300.2" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الباقات والتجربة المجانية</text>
+<rect x="846.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="965.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">سوق الرحلات</text>
+<text x="965.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">tripgate.com</text>
+<text x="965.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رحلات كل الشركات</text>
+<rect x="590.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="709.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">صفحة الشركة</text>
+<text x="709.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">/a/&lt;slug&gt;</text>
+<text x="709.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رحلات الشركة فقط</text>
+<rect x="300.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="410.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">لوحة الشركة</text>
+<text x="410.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الرحلات والحجوزات</text>
+<text x="410.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">والفريق والتقارير</text>
+<rect x="60.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="170.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">السوبر أدمن</text>
+<text x="170.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الشركات والباقات</text>
+<text x="170.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">والاشتراكات</text>
+<rect x="40.0" y="420.0" width="1320" height="64" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="458.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">واجهة React · نظام تصميم يبدأ من RTL</text>
+<path d="M 1221.0 370.0 L 1221.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)"/>
+<path d="M 965.0 370.0 L 965.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)"/>
+<path d="M 709.0 370.0 L 709.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)"/>
+<path d="M 410.0 370.0 L 410.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)"/>
+<path d="M 170.0 370.0 L 170.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)"/>
+<rect x="330.0" y="540.0" width="740" height="120" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="582.5" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">ASP.NET Core Minimal API (C#)</text>
+<text x="700.0" y="610.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">مصادقة JWT مع تشفير BCrypt وصلاحيات claims · EF Core</text>
+<text x="700.0" y="632.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">فلتر عام: كل استعلام محصور بـ CompanyId الخاص بالمستخدم</text>
+<path d="M 700.0 484.0 L 700.0 538.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)" marker-start="url(#users0a-arr)"/>
+<rect x="588.0" y="498.0" width="104.03999999999999" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="640.0" y="515.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">HTTPS / JSON</text>
+<rect x="500.0" y="708.0" width="400" height="70" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="736.4" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL</text>
+<text x="700.0" y="763.0" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">مخطط مشترك والصفوف مُعلّمة بـ CompanyId</text>
+<path d="M 700.0 660.0 L 700.0 706.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)" marker-start="url(#users0a-arr)"/>
+</svg>
+<figcaption>خمس واجهات على <bdi dir="ltr">API</bdi> واحد متعدد المستأجرين</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="TripGate: five surfaces, one multi-tenant API">
+<title>TripGate: five surfaces, one multi-tenant API</title>
+<defs><marker id="users0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="800" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">TRIPGATE · ARCHITECTURE</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">TripGate: five surfaces, one multi-tenant API</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Every agency is a tenant; its data is isolated by CompanyId</text>
+<rect x="40.0" y="160.0" width="790" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="60.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="ltr" unicode-bidi="embed">Public (no login)</text>
+<rect x="860.0" y="160.0" width="500" height="210" rx="14" fill="#0E1930" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="880.0" y="190.0" font-size="15" font-weight="600" fill="#B4CCF5" text-anchor="start" direction="ltr" unicode-bidi="embed">Signed in (JWT)</text>
+<rect x="60.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="179.0" y="273.0" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Marketing site</text>
+<text x="179.0" y="300.2" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Plans + free trial</text>
+<rect x="316.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="435.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Marketplace</text>
+<text x="435.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">tripgate.com</text>
+<text x="435.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">All agencies' trips</text>
+<rect x="572.0" y="210.0" width="238" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="691.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agency page</text>
+<text x="691.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">/a/&lt;slug&gt;</text>
+<text x="691.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Only that agency's trips</text>
+<rect x="880.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="990.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agency dashboard</text>
+<text x="990.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trips, bookings,</text>
+<text x="990.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">team, reports</text>
+<rect x="1120.0" y="210.0" width="220" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1230.0" y="262.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Super admin</text>
+<text x="1230.0" y="289.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Agencies, plans,</text>
+<text x="1230.0" y="310.7" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">subscriptions</text>
+<rect x="40.0" y="420.0" width="1320" height="64" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="458.5" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">React frontend · RTL-first design system</text>
+<path d="M 179.0 370.0 L 179.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)"/>
+<path d="M 435.0 370.0 L 435.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)"/>
+<path d="M 691.0 370.0 L 691.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)"/>
+<path d="M 990.0 370.0 L 990.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)"/>
+<path d="M 1230.0 370.0 L 1230.0 418.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)"/>
+<rect x="330.0" y="540.0" width="740" height="120" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="582.5" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">ASP.NET Core Minimal API (C#)</text>
+<text x="700.0" y="610.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">JWT auth (BCrypt passwords, role claims) · EF Core</text>
+<text x="700.0" y="632.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Global query filter: every query scoped to the caller's CompanyId</text>
+<path d="M 700.0 484.0 L 700.0 538.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)" marker-start="url(#users0e-arr)"/>
+<rect x="708.0" y="498.0" width="104.03999999999999" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="760.0" y="515.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">HTTPS / JSON</text>
+<rect x="500.0" y="708.0" width="400" height="70" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="736.4" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL</text>
+<text x="700.0" y="763.0" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Shared schema, rows tagged by CompanyId</text>
+<path d="M 700.0 660.0 L 700.0 706.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)" marker-start="url(#users0e-arr)"/>
+</svg>
+<figcaption>Five surfaces on one multi-tenant API</figcaption></figure></section>
+<section class="cs-sec" id="constraints" aria-labelledby="constraints-h"><span class="num" aria-hidden="true">03</span><h2 id="constraints-h"><span class="ar" lang="ar">القيود والافتراضات</span><span class="en" lang="en">Constraints and assumptions</span></h2><div class="prose"><p class="ar" lang="ar">لم تُجرَ مقابلات قبل النسخة الأولى. يقوم التصميم على قيود واضحة وعلى افتراضات ما زالت تحتاج اختباراً.</p><p class="en" lang="en">No interviews were run before the first version. The design rests on constraints I could name and on assumptions I still need to test.</p></div><div class="prose"><ul class="ar" lang="ar"><li>يجب ألا ترى أي شركة عملاء أو حجوزات شركة أخرى</li><li>العربية و <bdi dir="ltr">RTL</bdi> أولاً، مع جداول كثيفة وأرقام تبقى سهلة القراءة</li><li>كلفة تشغيل منخفضة: <bdi dir="ltr">API</bdi> واحد وقاعدة بيانات واحدة لكل الشركات</li><li>افتراض: ستنقل الشركات حجوزاتها من الرسائل إذا كانت اللوحة أسرع من المحادثة</li><li>افتراض: الشهر الأول المجاني يخفّض عائق البدء للشركات الصغيرة</li></ul><ul class="en" lang="en"><li>One agency must never see another agency&#x27;s customers or bookings</li><li>Arabic RTL first, with dense tables and numbers that stay readable</li><li>Low running cost: one API and one database for every agency</li><li>Assumption: agencies will move bookings out of DMs if the dashboard is faster than chat</li><li>Assumption: a free first month lowers the barrier for small agencies</li></ul></div></section>
+<section class="cs-sec" id="flows" aria-labelledby="flows-h"><span class="num" aria-hidden="true">04</span><h2 id="flows-h"><span class="ar" lang="ar">المسارات الأساسية</span><span class="en" lang="en">Key flows</span></h2><div class="prose"><p class="ar" lang="ar">يبدأ الحجز من صفحة عامة وينتهي بقرار من موظف في الشركة. خطوة الموافقة مقصودة: افترضنا أن الشركات تريد تأكيد المقاعد والدفع قبل الالتزام، كما تفعل في المحادثات اليوم.</p><p class="en" lang="en">A booking starts on a public page and ends with a decision by a person at the agency. That approval step is intentional: we assumed agencies want to confirm seats and payment before they commit, as they do in chat today.</p></div><div class="prose"><ul class="ar" lang="ar"><li>المسافر: يجد رحلة ويفتح تفاصيلها ويرسل طلب حجز (الاسم والرقم وعدد المسافرين)</li><li>الشركة: يصل الحجز بحالة «قيد الانتظار» ويوافق الموظف أو يرفض من الجدول</li><li>بعد انتهاء الرحلة يُعلَّم الحجز «مكتمل»</li></ul><ul class="en" lang="en"><li>Traveller: find a trip, open details, send a booking (name, phone, travellers)</li><li>Agency: the booking arrives as Pending, staff approve or reject from the table</li><li>After the trip, the booking is marked Completed</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="مسار الحجز: المسافر ← الشركة">
+<title>مسار الحجز: المسافر ← الشركة</title>
+<defs><marker id="flows0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">TripGate · مسار المستخدم</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">مسار الحجز: المسافر ← الشركة</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">الحجز يصل كطلب، وموظف في الشركة يقرّر</text>
+<rect x="1130.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1245.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">إيجاد رحلة</text>
+<text x="1245.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">سوق الرحلات أو</text>
+<text x="1245.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">صفحة الشركة</text>
+<circle cx="1338.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1338.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<rect x="860.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="975.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تفاصيل الرحلة</text>
+<text x="975.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">التواريخ والسعر</text>
+<text x="975.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">والمقاعد المتبقية</text>
+<circle cx="1068.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1068.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<rect x="590.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="705.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الحجز</text>
+<text x="705.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الاسم والرقم</text>
+<text x="705.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">وعدد المسافرين</text>
+<circle cx="798.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="798.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 1128.0 300.0 L 1092.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<path d="M 858.0 300.0 L 822.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="320.0" y="230.0" width="230" height="140" rx="14" fill="#16294F" stroke="#F5B83D" stroke-width="1.5"/>
+<text x="435.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">قيد الانتظار</text>
+<text x="435.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">يظهر في جدول</text>
+<text x="435.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">حجوزات الشركة</text>
+<circle cx="528.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="528.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 588.0 300.0 L 552.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="40.0" y="150.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="145.0" y="198.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مؤكَّد</text>
+<text x="145.0" y="225.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الموظف ضغط «موافقة»</text>
+<rect x="40.0" y="400.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="145.0" y="448.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">ملغى</text>
+<text x="145.0" y="475.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الموظف ضغط «رفض»</text>
+<path d="M 320.0 270.0 L 285.0 270.0 L 285.0 205.0 L 252.0 205.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<path d="M 320.0 330.0 L 285.0 330.0 L 285.0 455.0 L 252.0 455.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#flows0a-arr)"/>
+<rect x="78.9" y="286.8" width="132.125" height="26.5" rx="13.25" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="145.0" y="304.5" font-size="12.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بعد الرحلة ← مكتمل</text>
+<path d="M 145.0 260.0 L 145.0 284.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840.0" y="470.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">الحالات: قيد الانتظار · مؤكَّد · ملغى · مكتمل</text>
+<text x="840.0" y="500.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">الإيرادات والتقارير تحتسب الحجوزات المؤكَّدة فقط</text>
+</svg>
+<figcaption>مسار الحجز من المسافر إلى الشركة</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Booking flow: traveller → agency">
+<title>Booking flow: traveller → agency</title>
+<defs><marker id="flows0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">TRIPGATE · USER FLOW</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Booking flow: traveller → agency</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Bookings arrive as requests; a person at the agency decides</text>
+<rect x="40.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="155.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Find a trip</text>
+<text x="155.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Marketplace or</text>
+<text x="155.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">agency page</text>
+<circle cx="62.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="62.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<rect x="310.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="425.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trip details</text>
+<text x="425.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Dates, price,</text>
+<text x="425.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">seats left</text>
+<circle cx="332.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="332.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<rect x="580.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="695.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Book</text>
+<text x="695.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Name, phone,</text>
+<text x="695.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">travellers</text>
+<circle cx="602.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="602.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 272.0 300.0 L 308.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<path d="M 542.0 300.0 L 578.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="850.0" y="230.0" width="230" height="140" rx="14" fill="#16294F" stroke="#F5B83D" stroke-width="1.5"/>
+<text x="965.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pending</text>
+<text x="965.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Shows in the agency's</text>
+<text x="965.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">bookings table</text>
+<circle cx="872.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="872.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 812.0 300.0 L 848.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="1150.0" y="150.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1255.0" y="198.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Confirmed</text>
+<text x="1255.0" y="225.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Staff tapped Approve</text>
+<rect x="1150.0" y="400.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="1255.0" y="448.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Cancelled</text>
+<text x="1255.0" y="475.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Staff tapped Reject</text>
+<path d="M 1080.0 270.0 L 1115.0 270.0 L 1115.0 205.0 L 1148.0 205.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<path d="M 1080.0 330.0 L 1115.0 330.0 L 1115.0 455.0 L 1148.0 455.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#flows0e-arr)"/>
+<rect x="1162.0" y="286.8" width="186.0" height="26.5" rx="13.25" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1255.0" y="304.5" font-size="12.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">After the trip → Completed</text>
+<path d="M 1255.0 260.0 L 1255.0 284.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560.0" y="470.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Statuses: Pending · Confirmed · Cancelled · Completed</text>
+<text x="560.0" y="500.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Revenue and reports count confirmed bookings only</text>
+</svg>
+<figcaption>Booking flow from traveller to agency</figcaption></figure></section>
+<section class="cs-sec" id="decisions" aria-labelledby="decisions-h"><span class="num" aria-hidden="true">05</span><h2 id="decisions-h"><span class="ar" lang="ar">القرارات الأساسية</span><span class="en" lang="en">Key decisions</span></h2><div class="prose"><p class="ar" lang="ar">القرارات التي شكّلت المنتج، وثمن كل قرار.</p><p class="en" lang="en">The decisions that shaped the product, and what each one costs.</p></div><div class="grid2 decs"><article class="box dec">
+  <h3><span class="ar" lang="ar">سوق رحلات مركزي وصفحة لكل شركة من البيانات نفسها</span><span class="en" lang="en">A central marketplace and a page per agency, from the same data</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">تحصل الشركات على الظهور في <bdi dir="ltr">tripgate.com</bdi> وعلى رابط خاص (<bdi dir="ltr">tripgate.com/a</bdi>/&lt;<bdi dir="ltr">slug</bdi>&gt;) تضعه في حساب إنستغرام.</p><p class="en" lang="en">Agencies get discovery on tripgate.com and their own link (tripgate.com/a/&lt;slug&gt;) to put in their Instagram bio.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">في السوق تظهر رحلات الشركة بجانب رحلات منافسيها.</p><p class="en" lang="en">On the marketplace, an agency&#x27;s trips sit next to its competitors&#x27;.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">الحجز طلب يوافق عليه الموظف أو يرفضه</span><span class="en" lang="en">Bookings are requests that staff approve or reject</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">افترضنا أن الشركات تريد التأكد من التوفّر والدفع قبل الالتزام، كما تفعل في المحادثات اليوم. زرّا الموافقة والرفض داخل صف الحجز مباشرة.</p><p class="en" lang="en">We assumed agencies want to confirm availability and payment before committing, as they do in chat today. Approve and reject sit inline on the row.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">ينتظر المسافر التأكيد بدل الحجز الفوري.</p><p class="en" lang="en">The traveller waits for a confirmation instead of booking instantly.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">قاعدة بيانات مشتركة معزولة <span class="nw">بـ <bdi dir="ltr">CompanyId</bdi></span></span><span class="en" lang="en">One shared database, isolated by CompanyId</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">فلتر عام في <bdi dir="ltr">EF Core</bdi> يحصر كل استعلام بالشركة الموجودة في <bdi dir="ltr">JWT</bdi> المستخدم، فيكون العزل في مكان واحد.</p><p class="en" lang="en">An EF Core global query filter scopes every query to the company in the caller&#x27;s JWT, so isolation lives in one place.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">كل جدول جديد يجب إضافته للفلتر، ونسيان جدول واحد قد يسرّب البيانات.</p><p class="en" lang="en">Every new table must be added to the filter; forgetting one would leak data.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">المؤشرات أولاً في كل صفحة من اللوحة</span><span class="en" lang="en">KPIs first on every dashboard page</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">يفتح صاحب الشركة اللوحة ليعرف «كيف حالنا؟». والإيراد يحتسب الحجوزات المؤكَّدة فقط ليكون الرقم موثوقاً.</p><p class="en" lang="en">Owners open the dashboard to answer “how are we doing?”. Revenue counts confirmed bookings only, so the number is trustworthy.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">الأموال المعلّقة لا تظهر في الرقم الرئيسي، فقد يبدو أقل من المتوقع.</p><p class="en" lang="en">Pending money isn&#x27;t in the headline number, which can look lower than expected.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">أدوار للموظفين، وإيقاف الحساب بدل حذفه</span><span class="en" lang="en">Staff roles, and deactivate instead of delete</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar"><bdi dir="ltr">Admin</bdi> و <bdi dir="ltr">Manager</bdi> و <bdi dir="ltr">Sales</bdi> و <bdi dir="ltr">Staff</bdi> تطابق طريقة توزيع العمل في الشركات. والإيقاف يحفظ سجل كل حجز.</p><p class="en" lang="en">Admin, Manager, Sales and Staff map to how agencies split work. Deactivating keeps each booking&#x27;s history intact.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">الحسابات الموقوفة تبقى في القائمة وتحتاج تصفية.</p><p class="en" lang="en">Inactive accounts stay in the list and need filtering.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">الباقات: <bdi dir="ltr">Basic</bdi> و <bdi dir="ltr">Pro</bdi> و <bdi dir="ltr">Pro Annual</bdi> و <bdi dir="ltr">Custom</bdi> مع شهر تجربة مجاني</span><span class="en" lang="en">Plans: Basic, Pro, Pro Annual and Custom, with a 1-month free trial</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">تجرّب الشركات الصغيرة المنتج كاملاً قبل الدفع، وتحصل الكبيرة على باقة مخصّصة.</p><p class="en" lang="en">Small agencies can try the full product before paying; larger ones get a custom plan.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">التجربة تضيف حالات اشتراك على السوبر أدمن متابعتها، مثل تجربة تنتهي دون دفع.</p><p class="en" lang="en">A trial adds subscription states the super-admin has to follow, such as a trial that ends unpaid.</p>
+</article></div></section>
+<section class="cs-sec" id="iterations" aria-labelledby="iterations-h"><span class="num" aria-hidden="true">06</span><h2 id="iterations-h"><span class="ar" lang="ar">التكرارات</span><span class="en" lang="en">Iterations</span></h2><div class="prose"><p class="ar" lang="ar">أثبتت أول نسخة <bdi dir="ltr">MVP</bdi> الأساس (الشركات والرحلات والحجوزات والعزل). ثم وسّعته النسخ التالية.</p><p class="en" lang="en">The first MVP proved the core (agencies, trips, bookings, isolation). The next versions widened it.</p></div><div class="iter">
+  <h3><span class="ar" lang="ar">الواجهة العامة</span><span class="en" lang="en">Public side</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar"><bdi dir="ltr">MVP</bdi>: كل الواجهات تتطلب تسجيل دخول، مع صفحة عملاء عامة واحدة</p><p class="en" lang="en">MVP: every endpoint needed a login; one generic customer page</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">واجهات عامة للرحلات والحجز، وسوق رحلات مركزي، وصفحة لكل شركة</p><p class="en" lang="en">Public trip and booking endpoints, a central marketplace and per-agency pages</p></div>
+  </div>
+  <p class="why ar" lang="ar">لا يجب أن يحتاج المسافر حساباً ليرى رحلة، والشركات تحتاج رابطاً خاصاً بها.</p><p class="why en" lang="en">Travellers shouldn&#x27;t need an account to see a trip, and agencies need their own link.</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">الاتجاه البصري</span><span class="en" lang="en">Visual direction</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">أول تنسيق في <bdi dir="ltr">MVP</bdi>: كريمي دافئ وأخضر</p><p class="en" lang="en">First MVP stylesheet: warm cream and green</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">أزرق ملكي <bdi dir="ltr">#2563EB</bdi> مع كحلي <bdi dir="ltr">#102447</bdi> ونظام تصميم <bdi dir="ltr">RTL</bdi> كامل</p><p class="en" lang="en">Royal blue #2563EB with navy #102447 and a full RTL design system</p></div>
+  </div>
+  <p class="why ar" lang="ar">الأزرق يوحي بالهدوء والثقة لأداة تتعامل مع المال والحجوزات، ويناسب واجهات البيانات الكثيفة.</p><p class="why en" lang="en">Blue reads as calm and trustworthy for a tool that handles money and bookings, and works well in dense data views.</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">قاعدة البيانات</span><span class="en" lang="en">Database</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">عمل <bdi dir="ltr">MVP</bdi> على <bdi dir="ltr">SQL Server</bdi> محلي</p><p class="en" lang="en">MVP ran on a local SQL Server</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar"><bdi dir="ltr">PostgreSQL</bdi></p><p class="en" lang="en">PostgreSQL</p></div>
+  </div>
+  <p class="why ar" lang="ar">استضافة أبسط وأرخص لمنصة <bdi dir="ltr">SaaS</bdi> متعددة المستأجرين.</p><p class="why en" lang="en">Simpler and cheaper hosting for a multi-tenant SaaS.</p>
+</div></section>
+<section class="cs-sec" id="design-system" aria-labelledby="design-system-h"><span class="num" aria-hidden="true">07</span><h2 id="design-system-h"><span class="ar" lang="ar">نظام التصميم</span><span class="en" lang="en">Design system</span></h2><div class="prose"><p class="ar" lang="ar">بُنيت اللوحة باتجاه <bdi dir="ltr">RTL</bdi> أولاً: القائمة الجانبية على اليمين، والجداول تُقرأ من اليمين لليسار، والخط العربي هو الأساس. تظهر الحالة دائماً كشارة ملوّنة مع كلمة، لا باللون وحده.</p><p class="en" lang="en">The dashboard is built RTL-first: the sidebar sits on the right, tables read right to left, and Arabic typography leads. Status is always shown as a coloured pill with a word, never colour alone.</p></div><div class="prose"><ul class="ar" lang="ar"><li>الخط: <bdi dir="ltr">Cairo</bdi> للعربية</li><li>الألوان: أزرق ملكي <bdi dir="ltr">#2563EB</bdi>، أزرق العلامة <bdi dir="ltr">#246BFD</bdi>، كحلي <bdi dir="ltr">#102447</bdi></li><li>المكوّنات: بطاقات مؤشرات، جداول حجوزات بشارات حالة وإجراءات داخل الصف، وحالات فارغة</li><li>رسوم بيانية <span class="nw">بـ <bdi dir="ltr">Chart.js</bdi></span> للحجوزات والرحلات الأكثر طلباً وأداء الموظفين</li></ul><ul class="en" lang="en"><li>Type: Cairo for Arabic</li><li>Colour: royal blue #2563EB, brand blue #246BFD, navy #102447</li><li>Components: KPI cards, booking tables with status pills and inline actions, empty states</li><li>Charts with Chart.js for bookings, popular trips and staff performance</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="TripGate · هيكل أولي">
+<title>TripGate · هيكل أولي</title>
+<defs><marker id="design-system0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="560" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">الإطارات السلكية</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">TripGate · هيكل أولي</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">أُعيد رسمه من لوحة الشركة الفعلية. صناديق رمادية فقط، وباتجاه RTL كما في المنتج.</text>
+<rect x="87.1" y="38.5" width="81.72" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="128.0" y="56.7" font-size="13" font-weight="400" fill="#F5F8FF" text-anchor="middle" direction="rtl">هيكل أولي</text>
+<rect x="939.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="945.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="1289.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="1301.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="1295.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="1295.0" y="224.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="1311.0" y="228.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="1311.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="288.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="303.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1295.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="945.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="1215.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="973.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="983.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1245.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1211.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="1181.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="963.0" y="210.0" width="38" height="12" rx="4" fill="#9EA4AC"/>
+<rect x="963.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1015.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="997.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="991.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1041.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1093.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1075.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1069.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1120.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1172.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1154.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1148.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1198.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1250.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1232.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1226.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1085.0" y="304.0" width="190" height="118" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1195.0" y="312.0" width="70" height="7" rx="2" fill="#C5C9CF"/>
+<rect x="1093.0" y="326.0" width="174" height="66" rx="0" fill="#C5C9CF"/>
+<text x="1180.0" y="364.0" font-size="10" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">لوحة الترحيب</text>
+<rect x="963.0" y="304.0" width="116" height="118" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="1069.0" cy="327.0" r="5" fill="#C5C9CF"/>
+<rect x="1015.0" y="324.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="969.0" y="323.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="1069.0" cy="346.0" r="5" fill="#C5C9CF"/>
+<rect x="1015.0" y="343.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="969.0" y="342.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="1069.0" cy="365.0" r="5" fill="#C5C9CF"/>
+<rect x="1015.0" y="362.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="969.0" y="361.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="1069.0" cy="384.0" r="5" fill="#C5C9CF"/>
+<rect x="1015.0" y="381.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="969.0" y="380.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="1069.0" cy="403.0" r="5" fill="#C5C9CF"/>
+<rect x="1015.0" y="400.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="969.0" y="399.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<text x="1021.0" y="317.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">آخر الحجوزات</text>
+<text x="1119.0" y="299.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">بطاقات المؤشرات</text>
+<rect x="484.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="490.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="834.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="846.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="840.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="856.0" y="228.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="840.0" y="284.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="856.0" y="288.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="856.0" y="303.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="840.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="490.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="760.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="518.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="528.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="790.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="756.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="726.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="508.0" y="210.0" width="38" height="12" rx="4" fill="#9EA4AC"/>
+<rect x="508.0" y="240.0" width="312" height="180" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="508.0" y="240.0" width="312" height="18" rx="5" fill="#C5C9CF"/>
+<circle cx="808.0" cy="272.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="269.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="269.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="269.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="269.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="266.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="265.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="297.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="294.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="294.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="294.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="294.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="291.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="538.0" y="290.0" width="28" height="13" rx="3" fill="#9EA4AC"/>
+<rect x="512.0" y="290.0" width="22" height="13" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="808.0" cy="322.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="319.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="319.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="319.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="319.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="316.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="315.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="347.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="344.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="344.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="344.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="344.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="341.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="340.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="372.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="369.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="369.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="369.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="369.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="366.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="538.0" y="365.0" width="28" height="13" rx="3" fill="#9EA4AC"/>
+<rect x="512.0" y="365.0" width="22" height="13" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="808.0" cy="397.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="394.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="394.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="394.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="394.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="391.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="390.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<text x="740.0" y="252.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">العميل · الرحلة · المسافرون · التاريخ</text>
+<text x="540.0" y="252.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">الإجراء</text>
+<rect x="29.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="35.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="379.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="391.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="385.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="401.0" y="228.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="288.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="385.0" y="299.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="401.0" y="303.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="401.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="385.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="35.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="305.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="63.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="73.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="335.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="301.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="271.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="53.0" y="210.0" width="46" height="12" rx="4" fill="#C5C9CF"/>
+<rect x="53.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="105.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="87.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="81.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="131.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="183.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="165.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="159.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="210.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="262.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="244.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="238.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="288.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="340.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="322.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="316.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="175.0" y="296.0" width="190" height="126" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="285.0" y="320.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="185.0" y="330.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="185.0" y="330.0" width="170.0" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="285.0" y="344.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="185.0" y="354.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="215.6" y="354.0" width="139.4" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="285.0" y="368.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="185.0" y="378.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="239.4" y="378.0" width="115.60000000000001" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="285.0" y="392.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="185.0" y="402.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="266.6" y="402.0" width="88.4" height="5" rx="2" fill="#9EA4AC"/>
+<text x="235.0" y="310.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">الرحلات الأكثر طلباً</text>
+<rect x="53.0" y="296.0" width="116" height="126" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="159.0" cy="323.0" r="3" fill="#9EA4AC"/>
+<rect x="119.0" y="320.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="61.0" y="319.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="159.0" cy="341.0" r="3" fill="#9EA4AC"/>
+<rect x="119.0" y="338.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="61.0" y="337.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="159.0" cy="359.0" r="3" fill="#9EA4AC"/>
+<rect x="119.0" y="356.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="61.0" y="355.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="159.0" cy="377.0" r="3" fill="#9EA4AC"/>
+<rect x="119.0" y="374.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="61.0" y="373.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<text x="111.0" y="310.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">توزيع الحالات</text>
+<rect x="61.0" y="398.0" width="100" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="61.0" y="410.0" width="80" height="5" rx="2" fill="#C5C9CF"/>
+<text x="1155.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">1 · نظرة عامة</text>
+<text x="1155.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">4 مؤشرات أولاً، ثم نشاط اليوم</text>
+<text x="700.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">2 · الحجوزات: موافقة / رفض</text>
+<text x="700.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">الصفوف المعلّقة تحمل الإجراءين داخل الصف</text>
+<text x="245.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">3 · التقارير</text>
+<text x="245.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">نفس صف المؤشرات، وتفصيل أعمق أسفله</text>
+</svg>
+<figcaption>الهيكل الأولي لثلاث صفحات من اللوحة</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="TripGate · lo-fi structure">
+<title>TripGate · lo-fi structure</title>
+<defs><marker id="design-system0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="560" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">WIREFRAMES</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">TripGate · lo-fi structure</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Reconstructed from the real agency dashboard. Greyscale boxes only, RTL as in the product.</text>
+<rect x="1209.4" y="38.5" width="125.27000000000001" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1272.0" y="56.7" font-size="13" font-weight="400" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Lo-fi structure</text>
+<rect x="29.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="35.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="379.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="391.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="385.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="385.0" y="224.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="401.0" y="228.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="401.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="288.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="303.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="401.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="385.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="35.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="305.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="63.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="73.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="335.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="301.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="271.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="53.0" y="210.0" width="38" height="12" rx="4" fill="#9EA4AC"/>
+<rect x="53.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="105.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="87.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="81.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="131.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="183.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="165.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="159.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="210.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="262.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="244.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="238.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="288.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="340.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="322.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="316.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="175.0" y="304.0" width="190" height="118" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="285.0" y="312.0" width="70" height="7" rx="2" fill="#C5C9CF"/>
+<rect x="183.0" y="326.0" width="174" height="66" rx="0" fill="#C5C9CF"/>
+<text x="270.0" y="364.0" font-size="10" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Welcome panel</text>
+<rect x="53.0" y="304.0" width="116" height="118" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="159.0" cy="327.0" r="5" fill="#C5C9CF"/>
+<rect x="105.0" y="324.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="59.0" y="323.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="159.0" cy="346.0" r="5" fill="#C5C9CF"/>
+<rect x="105.0" y="343.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="59.0" y="342.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="159.0" cy="365.0" r="5" fill="#C5C9CF"/>
+<rect x="105.0" y="362.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="59.0" y="361.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="159.0" cy="384.0" r="5" fill="#C5C9CF"/>
+<rect x="105.0" y="381.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="59.0" y="380.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<circle cx="159.0" cy="403.0" r="5" fill="#C5C9CF"/>
+<rect x="105.0" y="400.0" width="46" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="59.0" y="399.0" width="22" height="8" rx="4" fill="#C5C9CF"/>
+<text x="111.0" y="317.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Recent bookings</text>
+<text x="209.0" y="299.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">KPI cards</text>
+<rect x="484.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="490.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="834.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="846.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="840.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="856.0" y="228.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="840.0" y="284.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="856.0" y="288.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="856.0" y="303.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="856.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="840.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="490.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="760.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="518.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="528.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="790.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="756.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="726.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="508.0" y="210.0" width="38" height="12" rx="4" fill="#9EA4AC"/>
+<rect x="508.0" y="240.0" width="312" height="180" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="508.0" y="240.0" width="312" height="18" rx="5" fill="#C5C9CF"/>
+<circle cx="808.0" cy="272.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="269.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="269.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="269.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="269.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="266.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="265.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="297.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="294.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="294.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="294.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="294.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="291.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="538.0" y="290.0" width="28" height="13" rx="3" fill="#9EA4AC"/>
+<rect x="512.0" y="290.0" width="22" height="13" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="808.0" cy="322.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="319.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="319.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="319.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="319.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="316.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="315.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="347.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="344.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="344.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="344.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="344.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="341.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="340.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="808.0" cy="372.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="369.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="369.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="369.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="369.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="366.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="538.0" y="365.0" width="28" height="13" rx="3" fill="#9EA4AC"/>
+<rect x="512.0" y="365.0" width="22" height="13" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="808.0" cy="397.0" r="6" fill="#C5C9CF"/>
+<rect x="760.0" y="394.0" width="38" height="6" rx="2" fill="#C5C9CF"/>
+<rect x="690.0" y="394.0" width="50" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="650.0" y="394.0" width="28" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="606.0" y="394.0" width="34" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="574.0" y="391.0" width="26" height="11" rx="5" fill="#C5C9CF"/>
+<rect x="512.0" y="390.0" width="54" height="13" rx="3" fill="#E4E6E9" stroke="#C5C9CF" stroke-width="1.2"/>
+<text x="740.0" y="252.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Customer · trip · travellers · date</text>
+<text x="540.0" y="252.0" font-size="9" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Action</text>
+<rect x="939.0" y="164.0" width="432" height="274" rx="12" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="945.0" y="170.0" width="420" height="262" rx="6" fill="#E4E6E9"/>
+<rect x="1289.0" y="170.0" width="76" height="262" rx="6" fill="#F4F5F7"/>
+<rect x="1301.0" y="180.0" width="52" height="10" rx="3" fill="#9EA4AC"/>
+<rect x="1295.0" y="198.0" width="64" height="18" rx="5" fill="#C5C9CF"/>
+<rect x="1311.0" y="228.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="243.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="258.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="273.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1311.0" y="288.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1295.0" y="299.0" width="64" height="13" rx="4" fill="#C5C9CF"/>
+<rect x="1311.0" y="303.0" width="40" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="1311.0" y="318.0" width="40" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1295.0" y="380.0" width="64" height="34" rx="5" fill="#C5C9CF"/>
+<rect x="945.0" y="170.0" width="344" height="22" rx="0" fill="#F4F5F7"/>
+<rect x="1215.0" y="179.0" width="62" height="5" rx="2" fill="#C5C9CF"/>
+<circle cx="973.0" cy="181.0" r="6" fill="#C5C9CF"/>
+<rect x="983.0" y="179.0" width="26" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1245.0" y="202.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1211.0" y="210.0" width="64" height="10" rx="2" fill="#9EA4AC"/>
+<rect x="1181.0" y="225.0" width="94" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="963.0" y="210.0" width="46" height="12" rx="4" fill="#C5C9CF"/>
+<rect x="963.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1015.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="997.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="991.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1041.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1093.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1075.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1069.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1120.0" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1172.0" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1154.0" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1148.0" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1198.5" y="240.0" width="72" height="48" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1250.5" y="246.0" width="12" height="12" rx="3" fill="#C5C9CF"/>
+<rect x="1232.5" y="263.0" width="30" height="4" rx="2" fill="#C5C9CF"/>
+<rect x="1226.5" y="271.0" width="36" height="8" rx="2" fill="#9EA4AC"/>
+<rect x="1085.0" y="296.0" width="190" height="126" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1195.0" y="320.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1095.0" y="330.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1095.0" y="330.0" width="170.0" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="1195.0" y="344.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1095.0" y="354.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1125.6" y="354.0" width="139.4" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="1195.0" y="368.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1095.0" y="378.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1149.4" y="378.0" width="115.60000000000001" height="5" rx="2" fill="#9EA4AC"/>
+<rect x="1195.0" y="392.0" width="70" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1095.0" y="402.0" width="170" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="1176.6" y="402.0" width="88.4" height="5" rx="2" fill="#9EA4AC"/>
+<text x="1145.0" y="310.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Most-booked trips</text>
+<rect x="963.0" y="296.0" width="116" height="126" rx="5" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<circle cx="1069.0" cy="323.0" r="3" fill="#9EA4AC"/>
+<rect x="1029.0" y="320.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="971.0" y="319.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="1069.0" cy="341.0" r="3" fill="#9EA4AC"/>
+<rect x="1029.0" y="338.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="971.0" y="337.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="1069.0" cy="359.0" r="3" fill="#9EA4AC"/>
+<rect x="1029.0" y="356.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="971.0" y="355.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<circle cx="1069.0" cy="377.0" r="3" fill="#9EA4AC"/>
+<rect x="1029.0" y="374.0" width="32" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="971.0" y="373.0" width="16" height="8" rx="2" fill="#9EA4AC"/>
+<text x="1021.0" y="310.0" font-size="9.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Status split</text>
+<rect x="971.0" y="398.0" width="100" height="5" rx="2" fill="#C5C9CF"/>
+<rect x="971.0" y="410.0" width="80" height="5" rx="2" fill="#C5C9CF"/>
+<text x="245.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1 · Dashboard overview</text>
+<text x="245.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4 KPIs first, then today's activity</text>
+<text x="700.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2 · Bookings: approve / reject</text>
+<text x="700.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pending rows carry the two actions inline</text>
+<text x="1155.0" y="478.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3 · Reports</text>
+<text x="1155.0" y="504.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Same KPI row, deeper breakdowns below</text>
+</svg>
+<figcaption>Lo-fi structure of three dashboard pages</figcaption></figure></section>
+<section class="cs-sec" id="final" aria-labelledby="final-h"><span class="num" aria-hidden="true">08</span><h2 id="final-h"><span class="ar" lang="ar">الواجهة النهائية</span><span class="en" lang="en">Final UI</span></h2><div class="prose"><p class="ar" lang="ar">الواجهة الفعلية المبنية، معروضة ببيانات تجريبية.</p><p class="en" lang="en">The real built frontend, shown with sample data.</p></div><div class="gallery desk"><figure><div class="dev-desk"><img src="../assets/projects/tripgate-1.webp" srcset="../assets/projects/tripgate-1-sm.webp 720w, ../assets/projects/tripgate-1.webp 1440w" sizes="(max-width: 1000px) 92vw, 900px" width="1440" height="900" loading="lazy" decoding="async" alt="لوحة الشركة: الإيرادات والحجوزات والعملاء (بيانات تجريبية)" data-alt-ar="لوحة الشركة: الإيرادات والحجوزات والعملاء (بيانات تجريبية)" data-alt-en="Agency dashboard: revenue, bookings and customers (sample data)"></div><figcaption><span class="ar" lang="ar">لوحة الشركة: الإيرادات والحجوزات والعملاء (بيانات تجريبية)</span><span class="en" lang="en">Agency dashboard: revenue, bookings and customers (sample data)</span></figcaption></figure><figure><div class="dev-desk"><img src="../assets/projects/tripgate-2.webp" srcset="../assets/projects/tripgate-2-sm.webp 720w, ../assets/projects/tripgate-2.webp 1440w" sizes="(max-width: 1000px) 92vw, 900px" width="1440" height="900" loading="lazy" decoding="async" alt="إدارة الرحلات مع شارات الحالة (بيانات تجريبية)" data-alt-ar="إدارة الرحلات مع شارات الحالة (بيانات تجريبية)" data-alt-en="Trips management with status pills (sample data)"></div><figcaption><span class="ar" lang="ar">إدارة الرحلات مع شارات الحالة (بيانات تجريبية)</span><span class="en" lang="en">Trips management with status pills (sample data)</span></figcaption></figure><figure><div class="dev-desk"><img src="../assets/projects/tripgate-3.webp" srcset="../assets/projects/tripgate-3-sm.webp 720w, ../assets/projects/tripgate-3.webp 1440w" sizes="(max-width: 1000px) 92vw, 900px" width="1440" height="900" loading="lazy" decoding="async" alt="الحجوزات مع الموافقة والرفض في الصفوف المعلّقة (بيانات تجريبية)" data-alt-ar="الحجوزات مع الموافقة والرفض في الصفوف المعلّقة (بيانات تجريبية)" data-alt-en="Bookings with approve / reject on pending rows (sample data)"></div><figcaption><span class="ar" lang="ar">الحجوزات مع الموافقة والرفض في الصفوف المعلّقة (بيانات تجريبية)</span><span class="en" lang="en">Bookings with approve / reject on pending rows (sample data)</span></figcaption></figure><figure><div class="dev-desk"><img src="../assets/projects/tripgate-4.webp" srcset="../assets/projects/tripgate-4-sm.webp 720w, ../assets/projects/tripgate-4.webp 1440w" sizes="(max-width: 1000px) 92vw, 900px" width="1440" height="900" loading="lazy" decoding="async" alt="التقارير: حالة الحجوزات والرحلات الأكثر طلباً وأداء الموظفين (بيانات تجريبية)" data-alt-ar="التقارير: حالة الحجوزات والرحلات الأكثر طلباً وأداء الموظفين (بيانات تجريبية)" data-alt-en="Reports: booking status, popular trips, staff performance (sample data)"></div><figcaption><span class="ar" lang="ar">التقارير: حالة الحجوزات والرحلات الأكثر طلباً وأداء الموظفين (بيانات تجريبية)</span><span class="en" lang="en">Reports: booking status, popular trips, staff performance (sample data)</span></figcaption></figure></div></section>
+<section class="cs-sec" id="outcome" aria-labelledby="outcome-h"><span class="num" aria-hidden="true">09</span><h2 id="outcome-h"><span class="ar" lang="ar">النتيجة</span><span class="en" lang="en">Outcome</span></h2><div class="prose"><p class="ar" lang="ar"><bdi dir="ltr">TripGate</bdi> في مرحلة التصميم والتطوير. بُني <bdi dir="ltr">API</bdi> النسخة الأولى وعزل المستأجرين ولوحة الشركة، ولا تستخدمه أي شركة بعد، لذلك لا توجد أرقام استخدام. وأنتجت أيضاً فيلماً متحركاً مدته 30 ثانية يروي قصة المنتج من الفوضى إلى السيطرة.</p><p class="en" lang="en">TripGate is in design and development. The MVP API, tenant isolation and the agency dashboard are built; no agencies are using it yet, so there are no usage numbers. I also made a 30-second motion film that tells the product story as chaos turning into control.</p></div><div class="outcome"><div class="box"><p class="ar" lang="ar">الحالة: قيد التصميم والتطوير</p><p class="en" lang="en">Status: in design and development</p></div><div class="box"><p class="ar" lang="ar">اختبار العزل: تسجيل شركتين والتأكد أن أياً منهما لا تقرأ عملاء الأخرى</p><p class="en" lang="en">Isolation check: register two agencies and confirm neither can read the other&#x27;s customers</p></div><div class="box"><p class="ar" lang="ar">ما تعلّمته: تحديد نموذج المستأجرين أولاً جعل كل شاشة لاحقة أبسط</p><p class="en" lang="en">What I learned: deciding the tenant model first made every later screen simpler</p></div></div></section>
+<section class="cs-sec" id="next" aria-labelledby="next-h"><span class="num" aria-hidden="true">10</span><h2 id="next-h"><span class="ar" lang="ar">الخطوات التالية</span><span class="en" lang="en">Next steps</span></h2><div class="prose"><p class="ar" lang="ar">قبل إضافة ميزات جديدة، أريد مراقبة موظفي الشركات وهم يستخدمون ما هو موجود.</p><p class="en" lang="en">Before adding features, I want to watch agency staff use what exists.</p></div><div class="prose"><ul class="ar" lang="ar"><li>اختبار قابلية الاستخدام مع موظفين من 3 شركات: إنشاء رحلة والموافقة على الحجوزات ورفضها</li><li>مقارنة وقت معالجة الحجز في <bdi dir="ltr">TripGate</bdi> مقابل واتساب</li><li><bdi dir="ltr">Refresh tokens</bdi> (رمز النسخة الأولى صالح 8 ساعات)</li><li>إشعارات واتساب لحالة الحجز</li><li>تقارير أعمق لأصحاب الشركات</li></ul><ul class="en" lang="en"><li>Usability test with staff from 3 agencies: create a trip, approve and reject bookings</li><li>Compare time to handle a booking in TripGate vs. in WhatsApp</li><li>Refresh tokens (the MVP token lasts 8 hours)</li><li>WhatsApp notifications for booking status</li><li>Deeper reports for owners</li></ul></div></section>
+
+  <nav class="pn" aria-label="دراسات حالة ثانية" data-label-ar="دراسات حالة ثانية" data-label-en="More case studies">
+  <a href="bdarbi.html"><small><svg class="back-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="ar" lang="ar">السابق</span><span class="en" lang="en">Previous</span></small><b><span class="ar" lang="ar">بدربي</span><span class="en" lang="en">Bdarbi</span></b></a>
+  <a class="nx" href="koma.html"><small><span class="ar" lang="ar">التالي</span><span class="en" lang="en">Next</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small><b><span class="ar" lang="ar">كومة</span><span class="en" lang="en">Koma</span></b></a>
+</nav>
+  </div>
+</div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><img src="../assets/img/logo-glow-76.webp" width="38" height="52" alt="" loading="lazy" decoding="async">
+      <div><b><span class="ar" lang="ar">أبو الحسن علي</span><span class="en" lang="en">Abo Alhussn Ali</span></b><br><span class="ar" lang="ar">آخر تحديث: كانون الأول 2026</span><span class="en" lang="en">Last updated: December 2026</span></div></div>
+    <div class="foot-links">
+      <a class="ext" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V6M6 11l6-6 6 6"/></svg><span class="ar" lang="ar">ارجع لفوك</span><span class="en" lang="en">Back to top</span></a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="رحلة الحجز للمسافر">
+<title>رحلة الحجز للمسافر</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">بدربي · مسار المستخدم</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">رحلة الحجز للمسافر</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">من البحث حتى الصعود، والدفع نقداً في الرحلة</text>
+<rect x="1122.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1232.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">البحث</text>
+<text x="1232.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">من / إلى + التاريخ</text>
+<circle cx="1320.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1320.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 1118.0 265.0 L 1082.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="856.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="966.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار الرحلة</text>
+<text x="966.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الوقت والسعر والمقاعد</text>
+<text x="966.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأعلى تقييماً أولاً</text>
+<circle cx="1054.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1054.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 852.0 265.0 L 816.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="590.0" y="190.0" width="220" height="150" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار المقاعد</text>
+<text x="700.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">خريطة مقاعد المركبة</text>
+<circle cx="788.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="788.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 586.0 265.0 L 550.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="324.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="434.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تأكيد الحجز</text>
+<text x="434.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">اسم لكل مقعد</text>
+<text x="434.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تذكرة: QR ورمز</text>
+<circle cx="522.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="522.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 320.0 265.0 L 284.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="58.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="168.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الصعود والدفع</text>
+<text x="168.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الكابتن يمسح التذكرة</text>
+<text x="168.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الدفع نقداً في الرحلة</text>
+<circle cx="256.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="256.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<path d="M 700.0 340.0 L 700.0 380.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 700.0 380.0 L 850.0 380.0 L 850.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 700.0 380.0 L 550.0 380.0 L 550.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="730.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="850.0" y="454.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مسافر وحده</text>
+<text x="850.0" y="481.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">يحجز مقعداً واحداً</text>
+<rect x="430.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="550.0" y="443.4" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">عائلة</text>
+<text x="550.0" y="470.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">عدّة مقاعد معاً</text>
+<text x="550.0" y="492.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">ويُسمح بأكثر من 4</text>
+<text x="700.0" y="556.0" font-size="14.5" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">مقاعد النساء مقفلة للرجل المسافر وحده</text>
+<rect x="870.6" y="358.5" width="190.78999999999996" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="966.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الوقت بنظام 12 ساعة (ص / م)</text>
+<rect x="71.0" y="358.5" width="194.03999999999996" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="168.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">لا دفع إلكتروني عند الإطلاق</text>
+</svg>

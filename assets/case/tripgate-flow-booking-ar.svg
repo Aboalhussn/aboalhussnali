@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="مسار الحجز: المسافر ← الشركة">
+<title>مسار الحجز: المسافر ← الشركة</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">TripGate · مسار المستخدم</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">مسار الحجز: المسافر ← الشركة</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">الحجز يصل كطلب، وموظف في الشركة يقرّر</text>
+<rect x="1130.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1245.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">إيجاد رحلة</text>
+<text x="1245.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">سوق الرحلات أو</text>
+<text x="1245.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">صفحة الشركة</text>
+<circle cx="1338.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1338.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<rect x="860.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="975.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تفاصيل الرحلة</text>
+<text x="975.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">التواريخ والسعر</text>
+<text x="975.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">والمقاعد المتبقية</text>
+<circle cx="1068.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1068.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<rect x="590.0" y="230.0" width="230" height="140" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="705.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الحجز</text>
+<text x="705.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الاسم والرقم</text>
+<text x="705.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">وعدد المسافرين</text>
+<circle cx="798.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="798.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 1128.0 300.0 L 1092.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 858.0 300.0 L 822.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="320.0" y="230.0" width="230" height="140" rx="14" fill="#16294F" stroke="#F5B83D" stroke-width="1.5"/>
+<text x="435.0" y="282.8" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">قيد الانتظار</text>
+<text x="435.0" y="310.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">يظهر في جدول</text>
+<text x="435.0" y="331.4" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">حجوزات الشركة</text>
+<circle cx="528.0" cy="230.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="528.0" y="235.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 588.0 300.0 L 552.0 300.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="40.0" y="150.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="145.0" y="198.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مؤكَّد</text>
+<text x="145.0" y="225.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الموظف ضغط «موافقة»</text>
+<rect x="40.0" y="400.0" width="210" height="110" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="145.0" y="448.3" font-size="19" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">ملغى</text>
+<text x="145.0" y="475.9" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الموظف ضغط «رفض»</text>
+<path d="M 320.0 270.0 L 285.0 270.0 L 285.0 205.0 L 252.0 205.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M 320.0 330.0 L 285.0 330.0 L 285.0 455.0 L 252.0 455.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arr)"/>
+<rect x="78.9" y="286.8" width="132.125" height="26.5" rx="13.25" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="145.0" y="304.5" font-size="12.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بعد الرحلة ← مكتمل</text>
+<path d="M 145.0 260.0 L 145.0 284.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840.0" y="470.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">الحالات: قيد الانتظار · مؤكَّد · ملغى · مكتمل</text>
+<text x="840.0" y="500.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">الإيرادات والتقارير تحتسب الحجوزات المؤكَّدة فقط</text>
+</svg>
