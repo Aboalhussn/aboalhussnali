@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bdarbi: booking intercity trips across Iraq — Case study | Abo Alhussn Ali</title>
+<script>(function(){var d=document.documentElement,P=d.lang;try{var q=new URLSearchParams(location.search).get('lang');if((q==='en'||q==='ar')&&q!==P){location.replace({"ar": "/work/bdarbi.html", "en": "/en/work/bdarbi.html"}[q]+location.hash);return}}catch(e){}d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('anim')})();window.__TITLES={"ar": "بدربي: حجز الرحلات بين المحافظات العراقية — دراسة حالة | أبو الحسن علي", "en": "Bdarbi: booking intercity trips across Iraq — Case study | Abo Alhussn Ali"};</script>
+<meta name="description" content="A passenger app and a partner app that turn garage-and-phone-call travel into trips you can see, compare and book.">
+<meta name="author" content="Abo Alhussn Ali">
+<meta name="theme-color" content="#03060D">
+<link rel="canonical" href="https://aboalhussnali.vercel.app/en/work/bdarbi">
+<link rel="alternate" hreflang="ar" href="https://aboalhussnali.vercel.app/work/bdarbi">
+<link rel="alternate" hreflang="en" href="https://aboalhussnali.vercel.app/en/work/bdarbi">
+<link rel="alternate" hreflang="x-default" href="https://aboalhussnali.vercel.app/work/bdarbi">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Abo Alhussn Ali — أبو الحسن علي">
+<meta property="og:title" content="Bdarbi: booking intercity trips across Iraq — Case study | Abo Alhussn Ali">
+<meta property="og:description" content="A passenger app and a partner app that turn garage-and-phone-call travel into trips you can see, compare and book.">
+<meta property="og:url" content="https://aboalhussnali.vercel.app/en/work/bdarbi">
+<meta property="og:image" content="https://aboalhussnali.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abo Alhussn Ali — Product &amp; UI/UX Designer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_IQ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bdarbi: booking intercity trips across Iraq — Case study | Abo Alhussn Ali">
+<meta name="twitter:description" content="A passenger app and a partner app that turn garage-and-phone-call travel into trips you can see, compare and book.">
+<meta name="twitter:image" content="https://aboalhussnali.vercel.app/assets/og-image.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="/assets/fonts/readex-pro-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="case-page">
+<a class="skip" href="#main"><span class="ar" lang="ar">تخطّى للمحتوى</span><span class="en" lang="en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/en/"><svg viewBox="0 0 867 1272" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g transform="translate(0,1272) scale(0.1,-0.1)" fill="currentColor"><path d="M7092 12116 c-331 -68 -605 -126 -608 -128 -5 -6 111 -277 124 -289
+6 -7 1240 235 1249 245 2 2 -27 69 -64 150 -45 96 -73 146 -83 145 -8 0 -286
+-56 -618 -123z M6590 11206 l-685 -113 0 -94 c2 -300 204 -474 611 -526 l131
+-17 429 57 c236 32 435 58 442 57 10 0 12 -52 10 -259 -3 -245 -4 -261 -24
+-288 -11 -15 -32 -34 -45 -40 -19 -10 -630 -13 -2866 -13 l-2843 0 0 -835 0
+-835 2653 0 c1680 0 2700 4 2784 10 217 17 380 75 523 187 172 134 311 380
+378 668 86 366 125 916 88 1233 -19 164 -59 333 -105 443 -74 177 -205 324
+-354 397 -114 57 -182 73 -322 77 -115 4 -151 -1 -805 -109z M1773 5701 l-153
+-86 0 -156 c0 -189 11 -236 74 -306 82 -91 198 -134 300 -113 109 22 197 86
+244 175 25 48 27 59 30 225 l3 175 -160 88 c-88 48 -166 87 -173 86 -7 -1 -82
+-40 -165 -88z M5400 5701 l-155 -88 -3 -104 c-4 -129 11 -246 38 -299 30 -59
+85 -109 159 -143 91 -43 172 -43 263 0 85 40 131 82 165 151 27 56 28 61 28
+227 l0 169 -155 87 c-85 48 -162 88 -170 88 -8 0 -85 -40 -170 -88z M1918
+4386 c-211 -354 -229 -388 -254 -487 -37 -139 -32 -173 155 -1164 94 -500 175
+-929 180 -952 l8 -43 -765 -597 -766 -598 834 -3 c459 -1 837 1 842 6 4 4 34
+68 67 142 126 288 225 655 256 948 l7 62 541 0 c305 0 581 5 632 10 112 13
+262 63 337 114 105 69 189 181 233 311 43 128 45 171 45 1203 0 540 -3 982 -6
+982 -17 0 -174 -44 -236 -66 -203 -73 -333 -172 -393 -301 -24 -50 -25 -59
+-25 -268 0 -242 -6 -271 -62 -302 -31 -17 -70 -18 -573 -18 l-539 0 -28 150
+c-38 208 -102 497 -154 705 -44 177 -130 490 -136 495 -2 2 -92 -146 -200
+-329z M5553 4397 c-106 -177 -206 -351 -222 -387 -42 -90 -65 -207 -58 -300 3
+-41 85 -497 182 -1013 97 -516 175 -945 173 -952 -2 -7 -259 -212 -573 -457
+-495 -385 -941 -733 -954 -744 -2 -2 374 -4 836 -4 l840 0 42 90 c91 197 176
+446 231 685 18 76 59 334 60 372 0 9 150 13 603 16 578 4 605 5 682 25 103 28
+228 90 288 142 62 55 134 165 165 253 51 146 52 177 52 1225 0 534 -3 972 -6
+972 -14 0 -135 -33 -209 -57 -196 -63 -355 -176 -414 -295 l-31 -61 0 -220 c0
+-244 -5 -268 -63 -302 -31 -19 -54 -20 -572 -20 l-540 0 -23 120 c-38 200
+-111 541 -153 710 -38 150 -138 517 -143 522 -1 1 -88 -143 -193 -320z M3368
+1142 l-158 -87 0 -156 c0 -110 4 -170 15 -206 21 -70 89 -144 170 -184 59 -29
+70 -31 147 -28 102 5 179 39 242 110 64 71 76 121 76 308 l0 156 -159 88 c-87
+48 -162 87 -167 87 -5 0 -80 -39 -166 -88z M6992 1142 l-153 -87 3 -180 c3
+-162 5 -184 25 -220 32 -61 90 -114 157 -146 51 -24 74 -29 137 -29 67 0 85 4
+147 35 77 39 124 85 156 154 18 40 21 68 24 216 l3 170 -161 88 c-88 48 -166
+87 -173 86 -7 0 -81 -39 -165 -87z"/></g></svg><span class="brand-name"><span class="ar" lang="ar">أبو الحسن علي</span><span class="en" lang="en">Abo Alhussn Ali</span></span></a>
+    <nav class="nav" aria-label="Main" data-label-ar="القائمة الرئيسية" data-label-en="Main"><a href="/en/#work"><span class="ar" lang="ar">أعمالي</span><span class="en" lang="en">Work</span></a><a href="/en/#about"><span class="ar" lang="ar">عني</span><span class="en" lang="en">About</span></a><a href="/en/#experience"><span class="ar" lang="ar">مسيرتي</span><span class="en" lang="en">Experience</span></a><a href="/en/#contact"><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></a></nav>
+    <div class="top-r">
+      <a class="lang" id="langBtn" href="/work/bdarbi.html" hreflang="ar" lang="ar" aria-label="التبديل إلى العربية">ع</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" data-label-ar="القائمة" data-label-en="Menu" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" data-label-ar="قائمة الموبايل" data-label-en="Mobile menu" aria-label="Mobile menu"><a href="/en/#work"><span class="ar" lang="ar">أعمالي</span><span class="en" lang="en">Work</span></a><a href="/en/#about"><span class="ar" lang="ar">عني</span><span class="en" lang="en">About</span></a><a href="/en/#experience"><span class="ar" lang="ar">مسيرتي</span><span class="en" lang="en">Experience</span></a><a href="/en/#contact"><span class="ar" lang="ar">تواصل</span><span class="en" lang="en">Contact</span></a></nav>
+<main id="main">
+<div class="wrap">
+<section class="cs-hero" id="top" aria-labelledby="csTitle">
+  <a class="back" href="/en/#work"><svg class="back-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="ar" lang="ar">رجوع للرئيسية</span><span class="en" lang="en">Back to home</span></a>
+  <p class="kicker" style="margin-top:14px"><span class="ar" lang="ar">دراسة حالة</span><span class="en" lang="en">Case study</span></p>
+  <h1 class="cs-title" id="csTitle"><span class="ar" lang="ar">بدربي: حجز الرحلات بين المحافظات العراقية</span><span class="en" lang="en">Bdarbi: booking intercity trips across Iraq</span></h1>
+  <p class="cs-one ar" lang="ar">تطبيق للمسافر وتطبيق للشركاء يحوّلان السفر عبر الكراجات والمكالمات إلى رحلات تراها وتقارنها وتحجزها.</p><p class="cs-one en" lang="en">A passenger app and a partner app that turn garage-and-phone-call travel into trips you can see, compare and book.</p>
+  <section class="tldr" aria-labelledby="tldrH"><h2 id="tldrH"><span class="ar" lang="ar">باختصار</span><span class="en" lang="en">TL;DR</span></h2><dl><div><dt><span class="ar" lang="ar">المشكلة</span><span class="en" lang="en">Problem</span></dt><dd><span class="ar" lang="ar">المسافر بين المحافظات العراقية لا يرى الرحلات ولا المقاعد المتبقية ولا السعر قبل أن يصل إلى الكراج، والكباتن ومكاتب السفر لا يملكون طريقة سهلة لنشر رحلاتهم.</span><span class="en" lang="en">Intercity travellers in Iraq can&#x27;t see trips, free seats or prices until they reach the garage, and captains and offices have no simple way to publish a trip.</span></dd></div><div><dt><span class="ar" lang="ar">شنو سويت</span><span class="en" lang="en">What I did</span></dt><dd><span class="ar" lang="ar">صمّمت المنتج و <bdi dir="ltr">UI/UX</bdi>: تطبيق للمسافر وتطبيق للشركاء ولوحة إدارة، بنيتها أولاً كنموذج تفاعلي صار مرجع بناء نسخة <bdi dir="ltr">Flutter</bdi>.</span><span class="en" lang="en">Product design and UI/UX for a passenger app, a partner app and a web admin, built first as a clickable prototype that became the spec for the Flutter build.</span></dd></div><div><dt><span class="ar" lang="ar">النتيجة</span><span class="en" lang="en">Outcome</span></dt><dd><span class="ar" lang="ar">التطبيقان مكتملا البناء والإطلاق قريباً على <bdi dir="ltr">Android</bdi> و <bdi dir="ltr">iOS</bdi>. لم يُطلق بعد ولم يُختبر مع مستخدمين، لذلك لا توجد أرقام.</span><span class="en" lang="en">Both apps are built and launching soon on Android and iOS. Not launched or user-tested yet, so there are no numbers.</span></dd></div></dl></section>
+  <dl class="cs-meta">
+  <div><dt><span class="ar" lang="ar">دوري</span><span class="en" lang="en">My role</span></dt><dd><span class="ar" lang="ar">تصميم المنتج، <bdi dir="ltr">UI/UX</bdi>، النموذج التفاعلي والتطوير</span><span class="en" lang="en">Product design, UI/UX, interactive prototype and development</span></dd></div>
+  <div><dt><span class="ar" lang="ar">المدة</span><span class="en" lang="en">Timeline</span></dt><dd><bdi>2026</bdi></dd></div>
+  <div><dt><span class="ar" lang="ar">المنصة</span><span class="en" lang="en">Platform</span></dt><dd><bdi dir="ltr">Android &amp; iOS (Flutter) + web admin</bdi></dd></div>
+  <div><dt><span class="ar" lang="ar">الفريق</span><span class="en" lang="en">Team</span></dt><dd><span class="ar" lang="ar">منتج خاص: أقود التصميم والتطوير</span><span class="en" lang="en">Own product: I lead the design and the build</span></dd></div>
+  <div><dt><span class="ar" lang="ar">التقنيات</span><span class="en" lang="en">Stack</span></dt><dd><ul class="chips" role="list"><li class="chip" dir="ltr">Flutter</li><li class="chip" dir="ltr">Flask</li><li class="chip" dir="ltr">PostgreSQL</li><li class="chip" dir="ltr">Redis</li><li class="chip" dir="ltr">React</li><li class="chip" dir="ltr">Figma</li><li class="chip" dir="ltr">React + Capacitor (prototype)</li></ul></dd></div>
+</dl>
+  <div class="cs-links"><span class="muted" style="align-self:center"><span class="ar" lang="ar">المستودع خاص</span><span class="en" lang="en">Private repository</span></span></div>
+  <div class="cs-cover"><a class="zoom phone" href="/assets/projects/bdarbi-2.webp" data-w="780" data-h="1688" data-cap-ar="الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-cap-en="Home in dark mode: rewards, destinations and today&#x27;s trips" aria-label="Open full-size image: Home in dark mode: rewards, destinations and today&#x27;s trips" data-label-ar="افتح الصورة بالحجم الكامل: الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-label-en="Open full-size image: Home in dark mode: rewards, destinations and today&#x27;s trips"><div class="dev-phone"><img src="/assets/projects/bdarbi-2-sm.webp" srcset="/assets/projects/bdarbi-2-sm.webp 360w, /assets/projects/bdarbi-2.webp 780w" sizes="(max-width: 700px) 30vw, 250px" width="780" height="1688" loading="eager" decoding="async" alt="Home in dark mode: rewards, destinations and today&#x27;s trips" data-alt-ar="الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-alt-en="Home in dark mode: rewards, destinations and today&#x27;s trips"></div></a><a class="zoom phone" href="/assets/projects/bdarbi-3.webp" data-w="780" data-h="1688" data-cap-ar="اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-cap-en="Choose a trip: destination chips, a date strip and results with rating and seats left" aria-label="Open full-size image: Choose a trip: destination chips, a date strip and results with rating and seats left" data-label-ar="افتح الصورة بالحجم الكامل: اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-label-en="Open full-size image: Choose a trip: destination chips, a date strip and results with rating and seats left"><div class="dev-phone"><img src="/assets/projects/bdarbi-3-sm.webp" srcset="/assets/projects/bdarbi-3-sm.webp 360w, /assets/projects/bdarbi-3.webp 780w" sizes="(max-width: 700px) 30vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Choose a trip: destination chips, a date strip and results with rating and seats left" data-alt-ar="اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-alt-en="Choose a trip: destination chips, a date strip and results with rating and seats left"></div></a><a class="zoom phone" href="/assets/projects/bdarbi-4.webp" data-w="780" data-h="1688" data-cap-ar="اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-cap-en="Seat selection: solo / family switch and ladies&#x27; seats marked" aria-label="Open full-size image: Seat selection: solo / family switch and ladies&#x27; seats marked" data-label-ar="افتح الصورة بالحجم الكامل: اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-label-en="Open full-size image: Seat selection: solo / family switch and ladies&#x27; seats marked"><div class="dev-phone"><img src="/assets/projects/bdarbi-4-sm.webp" srcset="/assets/projects/bdarbi-4-sm.webp 360w, /assets/projects/bdarbi-4.webp 780w" sizes="(max-width: 700px) 30vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Seat selection: solo / family switch and ladies&#x27; seats marked" data-alt-ar="اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-alt-en="Seat selection: solo / family switch and ladies&#x27; seats marked"></div></a></div>
+</section>
+<div class="cs-layout">
+  <nav class="toc" aria-labelledby="tocH">
+    <h2 id="tocH"><span class="ar" lang="ar">بهاي الصفحة</span><span class="en" lang="en">On this page</span></h2>
+    <ol><li><a href="#problem"><span class="ar" lang="ar">المشكلة</span><span class="en" lang="en">The problem</span></a></li><li><a href="#users"><span class="ar" lang="ar">لمن صُمّم</span><span class="en" lang="en">Who it&#x27;s for</span></a></li><li><a href="#constraints"><span class="ar" lang="ar">القيود والافتراضات</span><span class="en" lang="en">Constraints and assumptions</span></a></li><li><a href="#flows"><span class="ar" lang="ar">المسارات الأساسية</span><span class="en" lang="en">Key flows</span></a></li><li><a href="#decisions"><span class="ar" lang="ar">القرارات الأساسية</span><span class="en" lang="en">Key decisions</span></a></li><li><a href="#iterations"><span class="ar" lang="ar">التكرارات</span><span class="en" lang="en">Iterations</span></a></li><li><a href="#design-system"><span class="ar" lang="ar">نظام التصميم</span><span class="en" lang="en">Design system</span></a></li><li><a href="#final"><span class="ar" lang="ar">الواجهة النهائية</span><span class="en" lang="en">Final UI</span></a></li><li><a href="#outcome"><span class="ar" lang="ar">النتيجة</span><span class="en" lang="en">Outcome</span></a></li><li><a href="#next"><span class="ar" lang="ar">الخطوات التالية</span><span class="en" lang="en">Next steps</span></a></li></ol>
+  </nav>
+  <div class="cs-body">
+<section class="cs-sec" id="problem" aria-labelledby="problem-h"><span class="num" aria-hidden="true">01</span><h2 id="problem-h"><span class="ar" lang="ar">المشكلة</span><span class="en" lang="en">The problem</span></h2><div class="prose"><p class="ar" lang="ar">ما زال السفر بين المحافظات العراقية يُرتَّب بشكل غير رسمي: يذهب المسافر إلى الكراج أو يتصل هنا وهناك. لا يعرف المسافر الرحلات المتاحة اليوم ولا عدد المقاعد المتبقية ولا السعر إلا عند وصوله. ولا يملك الكباتن ومكاتب السفر طريقة سهلة لنشر رحلاتهم وملئها.</p><p class="en" lang="en">Travel between Iraqi governorates is still arranged informally: people go to a garage or call around. A passenger can&#x27;t see which trips leave today, how many seats are left or what they cost until they arrive. Captains and tourism offices have no simple way to publish a trip and fill it.</p></div><div class="prose"><ul class="ar" lang="ar"><li>المسافر: لا يرى الرحلات أو المقاعد أو الأسعار قبل خروجه من البيت</li><li>الكابتن: يعتمد على الانتظار في الكراج والمعارف</li><li>مكاتب السفر: تنشر رحلاتها يدوياً على مواقع التواصل والهاتف</li></ul><ul class="en" lang="en"><li>Passengers: no visibility of trips, seats or prices before leaving home</li><li>Captains: depend on waiting at the garage and word of mouth</li><li>Tourism offices: publish trips by hand on social media and the phone</li></ul></div></section>
+<section class="cs-sec" id="users" aria-labelledby="users-h"><span class="num" aria-hidden="true">02</span><h2 id="users-h"><span class="ar" lang="ar">لمن صُمّم</span><span class="en" lang="en">Who it&#x27;s for</span></h2><div class="prose"><p class="ar" lang="ar">لبدربي ست فئات من المستخدمين بمهام مختلفة جداً. بدل تطبيق واحد يحاول خدمة الجميع، رسمت ما تحتاجه كل فئة وجمعتها حسب مستوى الثقة والصلاحيات المطلوبة.</p><p class="en" lang="en">Bdarbi has six audiences with very different jobs. Instead of one app that tries to serve everyone, I mapped who needs what and grouped them by how much trust and control they need.</p></div><div class="prose"><ul class="ar" lang="ar"><li>المسافر: يجد رحلة ويختار مقعده ويستلم تذكرته</li><li>الكابتن (السائق): يُوثَّق حسابه وينشر رحلته ويدير ركّابه</li><li>مكاتب السفر والحملات: تدير عدّة رحلات وسفرات وأسطولاً وسائقين</li><li>الفنادق: أن يصل إليها المسافرون (المرحلة الأولى: تواصل مباشر فقط)</li><li>الإدارة: توافق على الشركاء وتدير الكراجات والاشتراكات والدعم</li></ul><ul class="en" lang="en"><li>Passengers: find a trip, pick seats, get a ticket</li><li>Captains (drivers): get verified, publish a trip, manage passengers</li><li>Tourism and campaign (<bdi lang="ar" dir="rtl">حملات</bdi>) offices: run several trips and tours, manage a fleet and drivers</li><li>Hotels: be found by travellers (phase 1: contact only)</li><li>Admin: approve partners, manage garages, subscriptions and support</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="منظومة بدربي: تطبيقان وخادم واحد">
+<title>منظومة بدربي: تطبيقان وخادم واحد</title>
+<defs><marker id="users0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1280" height="800" fill="#0A1222"/>
+<text x="1232.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">بدربي · خريطة النظام</text>
+<text x="1232.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">منظومة بدربي: تطبيقان وخادم واحد</text>
+<text x="1232.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">من يستخدم كل واجهة، وكيف ترتبط ببعضها</text>
+<rect x="892.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="rtl">تطبيق المسافر</text>
+<text x="1062.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">«بدربي» · تطبيق Flutter لأجهزة Android و iOS</text>
+<rect x="916.0" y="252.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="283.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">البحث بالمسار والتاريخ</text>
+<rect x="916.0" y="318.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="349.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار الرحلة والمقاعد</text>
+<rect x="916.0" y="384.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="415.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تذكرة برمز QR</text>
+<rect x="916.0" y="450.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="481.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">حالة الرحلة وتتبّعها</text>
+<rect x="916.0" y="516.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="547.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">قائمة الفنادق</text>
+<rect x="476.0" y="200.0" width="328" height="190" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="256.1" font-size="21" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الخادم (Backend)</text>
+<text x="640.0" y="284.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Flask API</text>
+<text x="640.0" y="306.5" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL · Redis</text>
+<text x="640.0" y="328.3" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأدوار: مسافر، كابتن،</text>
+<text x="640.0" y="350.0" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">مكتب، سائق مكتب، إدارة</text>
+<rect x="476.0" y="470.0" width="328" height="112" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="518.6" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">لوحة الإدارة (ويب)</text>
+<text x="640.0" y="546.4" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">React · تخطيط موقع بقائمة جانبية</text>
+<rect x="48.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="rtl">تطبيق الشركاء</text>
+<text x="218.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">«كابتن بدربي» · تطبيق واحد لثلاثة أدوار</text>
+<rect x="72.0" y="252.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="286.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الكباتن (السائقون)</text>
+<text x="218.0" y="313.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">موافقة الإدارة قبل أول رحلة</text>
+<text x="218.0" y="333.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رحلة فعّالة واحدة في كل مرة</text>
+<rect x="72.0" y="368.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="402.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مكاتب السفر والحملات</text>
+<text x="218.0" y="429.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">عدّة رحلات في الوقت نفسه</text>
+<text x="218.0" y="449.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأسطول وسائقو المكتب</text>
+<rect x="72.0" y="484.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="518.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الإدارة</text>
+<text x="218.0" y="545.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تخطيط الموقع على iPad والحاسوب</text>
+<text x="218.0" y="565.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تخطيط التطبيق على الهاتف</text>
+<path d="M 892.0 295.0 L 804.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)" marker-start="url(#users0a-arr)"/>
+<path d="M 476.0 295.0 L 388.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)" marker-start="url(#users0a-arr)"/>
+<path d="M 640.0 390.0 L 640.0 470.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0a-arr)" marker-start="url(#users0a-arr)"/>
+<rect x="824.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="848.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="408.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="432.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="892.0" y="672.0" width="340" height="92" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="1062.0" y="710.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الفنادق · المرحلة الأولى</text>
+<text x="1062.0" y="737.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بدون حجز داخل التطبيق</text>
+<path d="M 1062.0 600.0 L 1062.0 670.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#users0a-arr)"/>
+<rect x="985.1" y="622.5" width="153.74000000000004" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1062.0" y="640.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">احجز ← واتساب / اتصال</text>
+<rect x="48.0" y="672.0" width="756" height="92" rx="14" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="426.0" y="706.0" font-size="16" font-weight="600" fill="#F5B83D" text-anchor="middle" direction="rtl">قواعد الإطلاق</text>
+<text x="426.0" y="738.0" font-size="15" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الدفع نقداً فقط · الكباتن والمكاتب يدفعون اشتراكاً تحدّده الإدارة لتشغيل الرحلات</text>
+</svg>
+<figcaption>تطبيقان وخادم واحد: من يستخدم كل واجهة</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Bdarbi ecosystem: two apps, one backend">
+<title>Bdarbi ecosystem: two apps, one backend</title>
+<defs><marker id="users0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1280" height="800" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">BDARBI · SYSTEM MAP</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Bdarbi ecosystem: two apps, one backend</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Who uses which surface, and how they connect</text>
+<rect x="48.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Passenger app</text>
+<text x="218.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">«Bdarbi» · Flutter · Android &amp; iOS</text>
+<rect x="72.0" y="252.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="283.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Search route + date</text>
+<rect x="72.0" y="318.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="349.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pick a trip and seats</text>
+<rect x="72.0" y="384.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="415.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Ticket with QR code</text>
+<rect x="72.0" y="450.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="481.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trip status &amp; tracking</text>
+<rect x="72.0" y="516.0" width="292" height="52" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="218.0" y="547.8" font-size="16" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Hotels list</text>
+<rect x="476.0" y="200.0" width="328" height="190" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="256.1" font-size="21" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Backend</text>
+<text x="640.0" y="284.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Flask API</text>
+<text x="640.0" y="306.5" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">PostgreSQL · Redis</text>
+<text x="640.0" y="328.3" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Roles: passenger, captain,</text>
+<text x="640.0" y="350.0" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">office, office driver, admin</text>
+<rect x="476.0" y="470.0" width="328" height="112" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="640.0" y="518.6" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Admin dashboard (web)</text>
+<text x="640.0" y="546.4" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">React · sidebar website layout</text>
+<rect x="892.0" y="160.0" width="340" height="440" rx="14" fill="#0E1930" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="198.0" font-size="21" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Partner app</text>
+<text x="1062.0" y="226.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">«Captain Bdarbi» · one app, 3 roles</text>
+<rect x="916.0" y="252.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="286.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Captains (drivers)</text>
+<text x="1062.0" y="313.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Approval before first trip</text>
+<text x="1062.0" y="333.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">One active trip at a time</text>
+<rect x="916.0" y="368.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="402.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Tourism &amp; campaign offices</text>
+<text x="1062.0" y="429.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Several trips at once</text>
+<text x="1062.0" y="449.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Fleet and office drivers</text>
+<rect x="916.0" y="484.0" width="292" height="104" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1062.0" y="518.9" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Admin</text>
+<text x="1062.0" y="545.2" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Website layout on iPad / desktop</text>
+<text x="1062.0" y="565.5" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">App layout on phone</text>
+<path d="M 388.0 295.0 L 476.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)" marker-start="url(#users0e-arr)"/>
+<path d="M 804.0 295.0 L 892.0 295.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)" marker-start="url(#users0e-arr)"/>
+<path d="M 640.0 390.0 L 640.0 470.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#users0e-arr)" marker-start="url(#users0e-arr)"/>
+<rect x="408.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="432.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="824.8" y="255.0" width="46.32" height="26" rx="13.0" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="848.0" y="272.3" font-size="12" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">API</text>
+<rect x="48.0" y="672.0" width="340" height="92" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="218.0" y="710.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Hotels · phase 1</text>
+<text x="218.0" y="737.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">No in-app booking</text>
+<path d="M 218.0 600.0 L 218.0 670.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#users0e-arr)"/>
+<rect x="135.0" y="622.5" width="166.08999999999997" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="218.0" y="640.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Book → WhatsApp / call</text>
+<rect x="476.0" y="672.0" width="756" height="92" rx="14" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="854.0" y="706.0" font-size="16" font-weight="600" fill="#F5B83D" text-anchor="middle" direction="ltr" unicode-bidi="embed">Launch rules</text>
+<text x="854.0" y="738.0" font-size="15" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Cash-only payments · captains &amp; offices pay an admin-set subscription to run trips</text>
+</svg>
+<figcaption>Two apps, one backend: who uses which surface</figcaption></figure></section>
+<section class="cs-sec" id="constraints" aria-labelledby="constraints-h"><span class="num" aria-hidden="true">03</span><h2 id="constraints-h"><span class="ar" lang="ar">القيود والافتراضات</span><span class="en" lang="en">Constraints and assumptions</span></h2><div class="prose"><p class="ar" lang="ar">لم يُجرَ بحث مستخدمين رسمي قبل النسخة الأولى. صمّمت حول قيود واضحة في السوق العراقي، ودوّنت افتراضاتي لتُختبر لاحقاً بدل أن أقدّمها كنتائج.</p><p class="en" lang="en">There was no formal user research before the first version. I designed around hard constraints from the Iraqi market and wrote my assumptions down so they can be tested, instead of presenting them as findings.</p></div><div class="prose"><ul class="ar" lang="ar"><li>لا يوجد شريك دفع إلكتروني بعد، لذلك الإطلاق بالدفع النقدي فقط</li><li>العربية و <bdi dir="ltr">RTL</bdi> أولاً، ونصوص الواجهة باللهجة العراقية، والإنجليزية والكردية عبر الترجمة</li><li>رقم الهاتف (<bdi dir="ltr">+964</bdi>) هو هوية المستخدم، ورمز التحقق عند التسجيل واستعادة كلمة السر فقط</li><li>افتراض: المستخدم العراقي يقرأ الوقت بنظام 12 ساعة (ص / م) لا 24 ساعة</li><li>افتراض: المسافر يثق بالرحلة أكثر عندما يكون الكابتن والمركبة موثّقين</li><li>كل شاشة تحتاج حالات: فارغة، تحميل، خطأ، ونجاح</li></ul><ul class="en" lang="en"><li>No payment-company partner yet, so launch is cash-only</li><li>Arabic RTL first, Iraqi-dialect UI copy; English and Kurdish via translation</li><li>Phone number (+964) is the identity; a verification code only at sign-up and password reset</li><li>Assumption: Iraqi users read time on a 12-hour clock (AM / PM), not 24-hour</li><li>Assumption: passengers trust a trip more when the captain and vehicle are verified</li><li>Every screen needs empty, loading, error and success states</li></ul></div></section>
+<section class="cs-sec" id="flows" aria-labelledby="flows-h"><span class="num" aria-hidden="true">04</span><h2 id="flows-h"><span class="ar" lang="ar">المسارات الأساسية</span><span class="en" lang="en">Key flows</span></h2><div class="prose"><p class="ar" lang="ar">يقوم المنتج على مسارين: مسافر يحجز مقعداً، وكابتن يكسب حق نشر رحلة. بنيت المسارين أولاً كنموذج تفاعلي (نسخ <bdi dir="ltr">Android</bdi> قابلة للتثبيت للتطبيقين ولوحة إدارة على الويب)، وأصبح هذا النموذج مرجع السلوك لبناء نسخة <bdi dir="ltr">Flutter</bdi> النهائية.</p><p class="en" lang="en">Two flows carry the product: a passenger booking a seat, and a captain earning the right to publish a trip. I built both as a clickable prototype first (installable Android builds of both apps plus a web admin), and that prototype became the behaviour spec for the production Flutter build.</p></div><div class="prose"><ul class="ar" lang="ar"><li>الحجز: البحث، اختيار الرحلة، اختيار المقاعد، التأكيد، ثم الصعود والدفع نقداً</li><li>الكابتن: التسجيل، تسجيل المركبة، رفع المستمسكات، انتظار الموافقة، الاشتراك، ثم النشر</li><li>المستمسكات المرفوضة تعود مع سبب الرفض ليعرف الكابتن ما يجب تصحيحه</li></ul><ul class="en" lang="en"><li>Booking: search, pick a trip, choose seats, confirm, board and pay cash</li><li>Captain: sign up, register vehicle, upload documents, wait for approval, subscribe, publish</li><li>Rejected documents come back with a reason, so the captain knows what to fix</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="رحلة الحجز للمسافر">
+<title>رحلة الحجز للمسافر</title>
+<defs><marker id="flows0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="1352.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">بدربي · مسار المستخدم</text>
+<text x="1352.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">رحلة الحجز للمسافر</text>
+<text x="1352.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">من البحث حتى الصعود، والدفع نقداً في الرحلة</text>
+<rect x="1122.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1232.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">البحث</text>
+<text x="1232.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">من / إلى + التاريخ</text>
+<circle cx="1320.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1320.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 1118.0 265.0 L 1082.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="856.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="966.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار الرحلة</text>
+<text x="966.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الوقت والسعر والمقاعد</text>
+<text x="966.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الأعلى تقييماً أولاً</text>
+<circle cx="1054.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1054.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 852.0 265.0 L 816.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="590.0" y="190.0" width="220" height="150" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">اختيار المقاعد</text>
+<text x="700.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">خريطة مقاعد المركبة</text>
+<circle cx="788.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="788.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 586.0 265.0 L 550.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="324.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="434.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تأكيد الحجز</text>
+<text x="434.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">اسم لكل مقعد</text>
+<text x="434.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تذكرة: QR ورمز</text>
+<circle cx="522.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="522.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 320.0 265.0 L 284.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="58.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="168.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الصعود والدفع</text>
+<text x="168.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الكابتن يمسح التذكرة</text>
+<text x="168.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الدفع نقداً في الرحلة</text>
+<circle cx="256.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="256.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<path d="M 700.0 340.0 L 700.0 380.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 700.0 380.0 L 850.0 380.0 L 850.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<path d="M 700.0 380.0 L 550.0 380.0 L 550.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0a-arr)"/>
+<rect x="730.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="850.0" y="454.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">مسافر وحده</text>
+<text x="850.0" y="481.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">يحجز مقعداً واحداً</text>
+<rect x="430.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="550.0" y="443.4" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">عائلة</text>
+<text x="550.0" y="470.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">عدّة مقاعد معاً</text>
+<text x="550.0" y="492.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">ويُسمح بأكثر من 4</text>
+<text x="700.0" y="556.0" font-size="14.5" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">مقاعد النساء مقفلة للرجل المسافر وحده</text>
+<rect x="870.6" y="358.5" width="190.78999999999996" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="966.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الوقت بنظام 12 ساعة (ص / م)</text>
+<rect x="71.0" y="358.5" width="194.03999999999996" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="168.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">لا دفع إلكتروني عند الإطلاق</text>
+</svg>
+<figcaption>مسار الحجز للمسافر</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Passenger booking flow">
+<title>Passenger booking flow</title>
+<defs><marker id="flows0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1400" height="600" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">BDARBI · USER FLOW</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Passenger booking flow</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">From search to boarding, cash paid on the trip</text>
+<rect x="58.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="168.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Search</text>
+<text x="168.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">From / to + date</text>
+<circle cx="80.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="80.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 282.0 265.0 L 318.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="324.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="434.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pick a trip</text>
+<text x="434.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Time, price, seats left</text>
+<text x="434.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Higher-rated captains first</text>
+<circle cx="346.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="346.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 548.0 265.0 L 584.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="590.0" y="190.0" width="220" height="150" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="700.0" y="258.7" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Choose seats</text>
+<text x="700.0" y="286.5" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Seat map of the vehicle</text>
+<circle cx="612.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="612.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 814.0 265.0 L 850.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="856.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="966.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Confirm</text>
+<text x="966.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">A name for each seat</text>
+<text x="966.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Ticket: QR + code</text>
+<circle cx="878.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="878.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 1080.0 265.0 L 1116.0 265.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="1122.0" y="190.0" width="220" height="150" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1232.0" y="248.2" font-size="20" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Board &amp; pay</text>
+<text x="1232.0" y="276.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Captain scans the ticket</text>
+<text x="1232.0" y="297.0" font-size="14" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Cash on the trip</text>
+<circle cx="1144.0" cy="190.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1144.0" y="195.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<path d="M 700.0 340.0 L 700.0 380.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 700.0 380.0 L 550.0 380.0 L 550.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<path d="M 700.0 380.0 L 850.0 380.0 L 850.0 410.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows0e-arr)"/>
+<rect x="430.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="550.0" y="454.2" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Solo traveller</text>
+<text x="550.0" y="481.7" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Books exactly 1 seat</text>
+<rect x="730.0" y="412.0" width="240" height="100" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="850.0" y="443.4" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Family</text>
+<text x="850.0" y="470.8" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Several seats together</text>
+<text x="850.0" y="492.6" font-size="14.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">more than 4 allowed</text>
+<text x="700.0" y="556.0" font-size="14.5" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Ladies' seats are locked for men travelling alone</text>
+<rect x="345.8" y="358.5" width="176.49" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="434.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">12-hour clock (AM / PM)</text>
+<rect x="1132.9" y="358.5" width="198.19999999999993" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1232.0" y="376.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">No online payment at launch</text>
+</svg>
+<figcaption>Passenger booking flow</figcaption></figure><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 530" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="مسار انضمام الكابتن">
+<title>مسار انضمام الكابتن</title>
+<defs><marker id="flows1a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1440" height="530" fill="#0A1222"/>
+<text x="1392.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">بدربي · تطبيق الشركاء</text>
+<text x="1392.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">مسار انضمام الكابتن</text>
+<text x="1392.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">التحقّق من الثقة يسبق نشر أي رحلة</text>
+<rect x="1200.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1295.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">إنشاء الحساب</text>
+<text x="1295.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الاسم والرقم وكلمة السر</text>
+<text x="1295.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رمز تحقّق عند التسجيل فقط</text>
+<circle cx="1368.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1368.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 1196.0 280.0 L 1166.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1a-arr)"/>
+<rect x="970.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1065.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">تسجيل المركبة</text>
+<text x="1065.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">النوع واللوحة والمقاعد</text>
+<text x="1065.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">تُقفل بعد الموافقة</text>
+<circle cx="1138.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1138.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 966.0 280.0 L 936.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1a-arr)"/>
+<rect x="740.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="835.0" y="253.1" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">رفع المستمسكات</text>
+<text x="835.0" y="279.8" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">إجازة السوق</text>
+<text x="835.0" y="300.0" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">(الوجه والظهر)</text>
+<text x="835.0" y="320.3" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">وسنوية المركبة</text>
+<circle cx="908.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="908.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 736.0 280.0 L 706.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1a-arr)"/>
+<rect x="510.0" y="200.0" width="190" height="160" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="605.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">بانتظار الموافقة</text>
+<text x="605.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">الإدارة تراجع</text>
+<text x="605.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">المستمسكات</text>
+<circle cx="678.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="678.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 506.0 280.0 L 476.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1a-arr)"/>
+<rect x="280.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="375.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">الاشتراك فعّال</text>
+<text x="375.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">باقة تحدّدها الإدارة</text>
+<text x="375.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بدون دفع لا رحلات</text>
+<circle cx="448.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="448.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<path d="M 276.0 280.0 L 246.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1a-arr)"/>
+<rect x="50.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="145.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">نشر رحلة</text>
+<text x="145.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رحلة فعّالة واحدة</text>
+<text x="145.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">بدون تعارض بالأوقات</text>
+<circle cx="218.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="218.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">6</text>
+<path d="M 605.0 360.0 L 605.0 420.0 L 835.0 420.0 L 835.0 366.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#flows1a-arr)"/>
+<rect x="615.9" y="406.5" width="208.20999999999998" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="720.0" y="424.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="rtl">رفض مع ذكر السبب ← إعادة الرفع</text>
+<text x="720.0" y="490.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">مكاتب السفر تمرّ بالموافقة نفسها، ويمكنها تشغيل عدّة رحلات وإضافة سائقيها.</text>
+</svg>
+<figcaption>مسار انضمام الكابتن</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 530" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Captain onboarding flow">
+<title>Captain onboarding flow</title>
+<defs><marker id="flows1e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1440" height="530" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">BDARBI · PARTNER APP</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Captain onboarding flow</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Trust is checked before a captain can publish a trip</text>
+<rect x="50.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="145.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Sign up</text>
+<text x="145.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Name, phone, password</text>
+<text x="145.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Code only at sign-up</text>
+<circle cx="72.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="72.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1</text>
+<path d="M 244.0 280.0 L 274.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1e-arr)"/>
+<rect x="280.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="375.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Register vehicle</text>
+<text x="375.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Type, plate, seats</text>
+<text x="375.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Locked after approval</text>
+<circle cx="302.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="302.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2</text>
+<path d="M 474.0 280.0 L 504.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1e-arr)"/>
+<rect x="510.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="605.0" y="253.1" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Upload documents</text>
+<text x="605.0" y="279.8" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Driving licence</text>
+<text x="605.0" y="300.0" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">(front + back)</text>
+<text x="605.0" y="320.3" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">and vehicle registration</text>
+<circle cx="532.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="532.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3</text>
+<path d="M 704.0 280.0 L 734.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1e-arr)"/>
+<rect x="740.0" y="200.0" width="190" height="160" rx="14" fill="#16294F" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="835.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Pending approval</text>
+<text x="835.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Admin reviews</text>
+<text x="835.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">documents</text>
+<circle cx="762.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="762.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">4</text>
+<path d="M 934.0 280.0 L 964.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1e-arr)"/>
+<rect x="970.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1065.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Subscription active</text>
+<text x="1065.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Plan set by admin</text>
+<text x="1065.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">No payment = no trips</text>
+<circle cx="992.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="992.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">5</text>
+<path d="M 1164.0 280.0 L 1194.0 280.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flows1e-arr)"/>
+<rect x="1200.0" y="200.0" width="190" height="160" rx="14" fill="#111F3B" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="1295.0" y="263.2" font-size="18" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Publish a trip</text>
+<text x="1295.0" y="289.9" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">One active trip</text>
+<text x="1295.0" y="310.1" font-size="13.5" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">No overlapping times</text>
+<circle cx="1222.0" cy="200.0" r="15" fill="#3B82F6" stroke="#0A1222" stroke-width="1.5"/>
+<text x="1222.0" y="205.5" font-size="15" font-weight="700" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">6</text>
+<path d="M 835.0 360.0 L 835.0 420.0 L 605.0 420.0 L 605.0 366.0" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#flows1e-arr)"/>
+<rect x="598.4" y="406.5" width="243.17999999999984" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="720.0" y="424.7" font-size="13" font-weight="400" fill="#B4CCF5" text-anchor="middle" direction="ltr" unicode-bidi="embed">Rejected with a reason → re-upload</text>
+<text x="720.0" y="490.0" font-size="15" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Tourism offices follow the same approval, can run several trips, and add their own drivers.</text>
+</svg>
+<figcaption>Captain onboarding flow</figcaption></figure></section>
+<section class="cs-sec" id="decisions" aria-labelledby="decisions-h"><span class="num" aria-hidden="true">05</span><h2 id="decisions-h"><span class="ar" lang="ar">القرارات الأساسية</span><span class="en" lang="en">Key decisions</span></h2><div class="prose"><p class="ar" lang="ar">كل قرار هنا جاء من قاعدة في العمل أو قيد في السوق، ولكل قرار ثمن قبلته عن قصد.</p><p class="en" lang="en">Each decision below came from a rule of the business or a constraint, and each one has a cost I accepted on purpose.</p></div><div class="grid2 decs"><article class="box dec">
+  <h3><span class="ar" lang="ar">تطبيقان: «بدربي» للمسافر و«كابتن بدربي» للشركاء</span><span class="en" lang="en">Two apps: «Bdarbi» for passengers, «Captain Bdarbi» for partners</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">المسافر والشريك يؤدّيان مهام مختلفة ويحتاجان مستويات ثقة مختلفة. الفصل يُبقي تطبيق المسافر قصيراً وبسيطاً.</p><p class="en" lang="en">Passengers and partners do different jobs and need different levels of trust. Keeping them apart keeps the passenger app short and simple.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">صفحتان في المتاجر ومساران للإصدار. قاعدة كود <bdi dir="ltr">Flutter</bdi> واحدة بنسختين تقلّل الكلفة.</p><p class="en" lang="en">Two store listings and two release tracks. One Flutter codebase with two flavours reduces the cost.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">تطبيق شركاء واحد للكباتن ومكاتب السفر والإدارة</span><span class="en" lang="en">One partner app for captains, tourism offices and admin</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">يشتركون في الأساس نفسه: الرحلات والركّاب والتذاكر. تحصل الإدارة على تخطيط موقع على <bdi dir="ltr">iPad</bdi> والحاسوب، وتخطيط تطبيق على الهاتف.</p><p class="en" lang="en">They share the same core: trips, passengers, tickets. Admin gets a website layout on iPad and desktop, and an app layout on the phone.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">منطق صلاحيات أكثر داخل تطبيق واحد، فكل شاشة يجب أن تُراجع لكل دور.</p><p class="en" lang="en">More role-based logic inside one app, so every screen must be checked per role.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">توثيق الكابتن قبل أول رحلة</span><span class="en" lang="en">Captains are verified before their first trip</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">إجازة السوق (الوجهان) وسنوية المركبة، ثم موافقة الإدارة. فالمسافر سيركب مركبة شخص لا يعرفه.</p><p class="en" lang="en">Driving licence (both sides) and the vehicle&#x27;s annual registration, then admin approval. Passengers are getting into a stranger&#x27;s vehicle.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">انضمام أبطأ وعمل يدوي على الإدارة.</p><p class="en" lang="en">Slower onboarding and manual work for the admin.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">تسجيل المركبة مرة واحدة ثم قفلها</span><span class="en" lang="en">Vehicle registered once, then locked</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">المركبة التي يحجزها المسافر هي نفسها التي تصل. ويمنع ذلك استبدال مركبة موثّقة بأخرى غير مفحوصة.</p><p class="en" lang="en">The vehicle a passenger books is the vehicle that arrives. It also stops swapping an approved vehicle for an unchecked one.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">تغيير المركبة يحتاج إلى الإدارة.</p><p class="en" lang="en">Changing a vehicle needs the admin.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">رحلة فعّالة واحدة للكابتن، وعدّة رحلات للمكتب</span><span class="en" lang="en">One active trip per captain; offices can run several</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">الكابتن سائق واحد بمركبة واحدة. ويرفض التطبيق أي رحلة جديدة يتعارض وقتها مع رحلة قائمة.</p><p class="en" lang="en">A captain is one driver in one vehicle. The app also refuses a new trip whose time overlaps an existing one.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">حرية أقل للكابتن الذي يريد نشر رحلات مستقبلية كثيرة دفعة واحدة.</p><p class="en" lang="en">Less freedom for captains who want to list many future trips at once.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">قاعدة المقاعد: المسافر وحده يحجز مقعداً واحداً، والعائلة تحجز عدّة مقاعد معاً</span><span class="en" lang="en">Seat rule: a solo traveller books 1 seat, a family books several together</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">تعكس طريقة بيع المقاعد اليوم. لكل مقعد اسم مسافر، ومقاعد النساء مقفلة للرجل المسافر وحده.</p><p class="en" lang="en">It mirrors how seats are sold today. Each seat carries a passenger name, and ladies&#x27; seats are locked for men travelling alone.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">الأصدقاء المسافرون معاً من غير العائلة لا يجدون خياراً مناسباً تماماً. هذه أول قاعدة يجب اختبارها مع المستخدمين.</p><p class="en" lang="en">Friends travelling together who aren&#x27;t a family don&#x27;t fit neatly. This is the first rule to test with users.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">الكابتن يرى تقييمه الكلي فقط، والتقييم يرتّب نتائج البحث</span><span class="en" lang="en">Captains see only their overall rating, and rating ranks search results</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">لا يمكن ربط تقييم بعينه بمسافر محدّد، والخدمة الجيدة تُكافأ بظهور أعلى.</p><p class="en" lang="en">A single review can&#x27;t be traced back to a passenger, and good service is rewarded with visibility.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">يحصل الكابتن على ملاحظات أقل تفصيلاً عمّا يجب تحسينه.</p><p class="en" lang="en">Captains get less specific feedback on what to improve.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">الأوقات بنظام 12 ساعة مع ص / م</span><span class="en" lang="en">Times on a 12-hour clock with <bdi lang="ar" dir="rtl">ص</bdi> / <bdi lang="ar" dir="rtl">م</bdi></span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">هكذا يقرأ المستخدم العراقي الوقت ويقوله. ويحدّد الكابتن الوقت على ساعة دائرية يسحب عقربها بإصبعه.</p><p class="en" lang="en">That is how Iraqi users read and say time. Captains set the time on a round clock face they drag with a finger.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">يجب أن تظهر علامة ص / م دائماً، وإلا قد تُقرأ رحلات الليل خطأً.</p><p class="en" lang="en">The <bdi lang="ar" dir="rtl">ص</bdi> / <bdi lang="ar" dir="rtl">م</bdi> label must always be visible, or night trips can be misread.</p>
+</article><article class="box dec">
+  <h3><span class="ar" lang="ar">الفنادق، المرحلة الأولى: زر الحجز يفتح واتساب أو اتصالاً</span><span class="en" lang="en">Hotels phase 1: the book button opens WhatsApp or a call</span></h3>
+  <span class="lbl"><span class="ar" lang="ar">ليش</span><span class="en" lang="en">Why</span></span><p class="ar" lang="ar">يجد المسافر الفندق الآن دون الحاجة لبناء نظام حجز ومخزون غرف أولاً.</p><p class="en" lang="en">Travellers can find a hotel now without building a booking engine and room inventory first.</p>
+  <span class="lbl"><span class="ar" lang="ar">الثمن (<bdi dir="ltr">trade-off</bdi>)</span><span class="en" lang="en">Trade-off</span></span><p class="ar" lang="ar">لا يستطيع بدربي تأكيد حجوزات الفنادق أو متابعتها.</p><p class="en" lang="en">Bdarbi can&#x27;t confirm or track hotel bookings.</p>
+</article></div></section>
+<section class="cs-sec" id="iterations" aria-labelledby="iterations-h"><span class="num" aria-hidden="true">06</span><h2 id="iterations-h"><span class="ar" lang="ar">التكرارات</span><span class="en" lang="en">Iterations</span></h2><div class="prose"><p class="ar" lang="ar">تغيّر شكل المنتج عدّة مرات قبل الإطلاق. هذه أهم التغييرات.</p><p class="en" lang="en">The product changed shape several times before launch. These are the changes that mattered most.</p></div><div class="iter">
+  <h3><span class="ar" lang="ar">الاسم</span><span class="en" lang="en">Name</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">كراج</p><p class="en" lang="en"><bdi lang="ar" dir="rtl">كراج</bdi> (Karaj)</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">بدربي</p><p class="en" lang="en"><bdi lang="ar" dir="rtl">بدربي</bdi> (Bdarbi)</p></div>
+  </div>
+  <p class="why ar" lang="ar">اسم «كراج» قريب جداً من تطبيق موجود اسمه «كراجي».</p><p class="why en" lang="en">«Karaj» was too close to an existing app called «Karaji».</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">هيكل التطبيق</span><span class="en" lang="en">App structure</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">نموذج واحد يضم كل الأدوار</p><p class="en" lang="en">One prototype that contained every role</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">تطبيق للمسافر وتطبيق شركاء واحد للكباتن والمكاتب والإدارة</p><p class="en" lang="en">A passenger app and one partner app for captains, offices and admin</p></div>
+  </div>
+  <p class="why ar" lang="ar">المسافر لا يحتاج شاشات الشركاء، والشريك يحتاج أدوات لا يجب أن يراها المسافر.</p><p class="why en" lang="en">Passengers never need partner screens, and partners need tools passengers shouldn&#x27;t see.</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">قاعدة المقاعد</span><span class="en" lang="en">Seat rule</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">حتى 4 مقاعد للحجز الواحد، مع خيار «ليسوا عائلة واحدة»</p><p class="en" lang="en">Up to 4 seats per booking, with a “not one family” flag</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">المسافر وحده: مقعد واحد. العائلة: عدّة مقاعد معاً، ويُسمح بأكثر من 4</p><p class="en" lang="en">Solo traveller: 1 seat. Family: several seats together, more than 4 allowed</p></div>
+  </div>
+  <p class="why ar" lang="ar">سقف الأربعة منع العائلات الكبيرة، وكان الخيار مربكاً. وضعان واضحان أسهل في الاختيار.</p><p class="why en" lang="en">The cap of 4 blocked larger families, and the flag was confusing. Two clear modes are easier to choose from.</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">نموذج الإيراد</span><span class="en" lang="en">Revenue model</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">عمولة <bdi dir="ltr">5%</bdi> على الدفع الإلكتروني</p><p class="en" lang="en">5% commission on electronic payments</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">اشتراكات يدفعها الكباتن والمكاتب بسعر تحدّده الإدارة، ومن دون اشتراك فعّال لا رحلات</p><p class="en" lang="en">Subscriptions that captains and offices pay, priced by the admin; no active subscription means no trips</p></div>
+  </div>
+  <p class="why ar" lang="ar">مع الدفع النقدي فقط لا توجد عملية إلكترونية تؤخذ منها عمولة.</p><p class="why en" lang="en">With cash-only payments there is no electronic payment to take a commission from.</p>
+</div><div class="iter">
+  <h3><span class="ar" lang="ar">الدفع</span><span class="en" lang="en">Payments</span></h3>
+  <div class="ba">
+    <div class="box before"><span class="lbl"><span class="ar" lang="ar">قبل</span><span class="en" lang="en">Before</span></span><p class="ar" lang="ar">شاشات في النموذج لزين كاش والبطاقة مع شاشة التأكيد</p><p class="en" lang="en">Prototype screens for ZainCash and card with a simulated confirmation</p></div>
+    <div class="arrow" aria-hidden="true"><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="box after"><span class="lbl"><span class="ar" lang="ar">بعد</span><span class="en" lang="en">After</span></span><p class="ar" lang="ar">الدفع نقداً فقط عند الإطلاق، مع إبقاء الكود جاهزاً لإضافة الدفع الإلكتروني لاحقاً</p><p class="en" lang="en">Cash only at launch; the code stays ready to add electronic payment later</p></div>
+  </div>
+  <p class="why ar" lang="ar">لا يوجد شريك دفع إلكتروني بعد.</p><p class="why en" lang="en">There is no payment-company partner yet.</p>
+</div></section>
+<section class="cs-sec" id="design-system" aria-labelledby="design-system-h"><span class="num" aria-hidden="true">07</span><h2 id="design-system-h"><span class="ar" lang="ar">نظام التصميم</span><span class="en" lang="en">Design system</span></h2><div class="prose"><p class="ar" lang="ar">صُمّمت اللغة البصرية للعربية أولاً: خط عرض للعناوين والأرقام، وخط نصوص عربي سهل القراءة، وكحلي داكن مع لمسة ذهبية دافئة للمكافآت. الوضع الداكن لوحة ألوان مصمّمة بذاتها، لا عكساً للوضع الفاتح.</p><p class="en" lang="en">The visual language is built for Arabic first: a display font for headings and numbers, a readable Arabic text font, and a deep navy with a warm gold accent for rewards. Dark mode is its own designed palette, not an inverted light theme.</p></div><div class="prose"><ul class="ar" lang="ar"><li>الخطوط: <bdi dir="ltr">Alexandria</bdi> للعناوين والأرقام و <bdi dir="ltr">IBM Plex Sans Arabic</bdi> للنصوص</li><li>الألوان: كحلي <bdi dir="ltr">#0B0558</bdi> وذهبي <bdi dir="ltr">#F5B83D</bdi> وأسطح بنفسجية فاتحة، ولون وردي مخصّص لمقاعد النساء</li><li>أهداف لمس كبيرة: أزرار رئيسية بارتفاع <bdi dir="ltr">56px</bdi> وزوايا <bdi dir="ltr">16px</bdi></li><li>الأرقام معزولة من اليسار لليمين داخل النص العربي حتى لا تنقلب الأسعار والأوقات</li><li>شاشات المسافر والكابتن عمودية فقط، وقسم الإدارة وحده يدور</li></ul><ul class="en" lang="en"><li>Type: Alexandria (headings, numbers) + IBM Plex Sans Arabic (text)</li><li>Colour: navy #0B0558, gold #F5B83D, soft lavender surfaces; a pink tone reserved for ladies&#x27; seats</li><li>Large touch targets: 56px primary buttons with 16px radius</li><li>Numbers isolated left-to-right inside RTL text, so prices and times never flip</li><li>Passenger and captain screens are portrait-only; only the admin area rotates</li></ul></div><figure class="fig dark ar" lang="ar"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" xml:lang="ar" lang="ar" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="بدربي · هيكل أولي">
+<title>بدربي · هيكل أولي</title>
+<defs><marker id="design-system0a-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1200" height="900" fill="#0A1222"/>
+<text x="1152.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="rtl">الإطارات السلكية</text>
+<text x="1152.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="rtl">بدربي · هيكل أولي</text>
+<text x="1152.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="rtl">أُعيد رسمه من شاشات النموذج الفعلية. صناديق رمادية فقط، وباتجاه RTL كما في التطبيق.</text>
+<rect x="87.1" y="38.5" width="81.72" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="128.0" y="56.7" font-size="13" font-weight="400" fill="#F5F8FF" text-anchor="middle" direction="rtl">هيكل أولي</text>
+<rect x="802.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="810.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<circle cx="1068.0" cy="210.0" r="22" fill="#9EA4AC"/>
+<rect x="938.0" y="196.0" width="104" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="960.0" y="216.0" width="82" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="876.0" y="197.0" width="52" height="26" rx="13" fill="#C5C9CF"/>
+<rect x="826.0" y="194.0" width="34" height="34" rx="10" fill="#C5C9CF"/>
+<rect x="826.0" y="252.0" width="268" height="122" rx="18" fill="#9EA4AC"/>
+<text x="960.0" y="272.0" font-size="11" font-weight="600" fill="#4B515A" text-anchor="middle" direction="rtl">بطاقة المكافآت</text>
+<rect x="970.0" y="288.0" width="108" height="38" rx="10" fill="#C5C9CF"/>
+<rect x="842.0" y="288.0" width="108" height="38" rx="10" fill="#C5C9CF"/>
+<rect x="842.0" y="346.0" width="236" height="7" rx="4" fill="#C5C9CF"/>
+<rect x="960.0" y="346.0" width="118" height="7" rx="4" fill="#F4F5F7"/>
+<rect x="988.0" y="390.0" width="106" height="14" rx="6" fill="#C5C9CF"/>
+<rect x="826.0" y="392.0" width="52" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="1032.0" y="416.0" width="62" height="28" rx="14" fill="#9EA4AC"/>
+<rect x="968.0" y="416.0" width="56" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="882.0" y="416.0" width="78" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="826.0" y="416.0" width="48" height="28" rx="14" fill="#C5C9CF"/>
+<text x="960.0" y="460.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">شرائح الوجهات</text>
+<rect x="962.0" y="468.0" width="132" height="98" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1022.0" y="482.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="974.0" y="482.0" width="34" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="1034.0" y="506.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="974.0" y="512.0" width="50" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="974.0" y="540.0" width="44" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="1032.0" y="542.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="826.0" y="468.0" width="132" height="98" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="886.0" y="482.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="838.0" y="482.0" width="34" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="898.0" y="506.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="838.0" y="512.0" width="50" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="838.0" y="540.0" width="44" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="896.0" y="542.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<text x="960.0" y="584.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">كروت الرحلات · تمرير أفقي</text>
+<rect x="998.0" y="596.0" width="96" height="14" rx="6" fill="#C5C9CF"/>
+<rect x="826.0" y="598.0" width="80" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="962.0" y="622.0" width="132" height="84" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="1022.0" y="636.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="1034.0" y="660.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="826.0" y="622.0" width="132" height="84" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="886.0" y="636.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="898.0" y="660.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="826.0" y="738.0" width="268" height="48" rx="24" fill="#C5C9CF"/>
+<circle cx="858.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="908.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="958.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="1008.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<rect x="1034.0" y="744.0" width="52" height="36" rx="18" fill="#F4F5F7"/>
+<text x="960.0" y="732.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">شريط التبويب</text>
+<rect x="442.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="450.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<rect x="450.0" y="160.0" width="300" height="252" rx="34" fill="#9EA4AC"/>
+<rect x="706.0" y="188.0" width="30" height="30" rx="9" fill="#C5C9CF"/>
+<rect x="590.0" y="194.0" width="108" height="18" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="191.0" width="86" height="24" rx="12" fill="#C5C9CF"/>
+<rect x="466.0" y="230.0" width="268" height="38" rx="12" fill="#C5C9CF"/>
+<rect x="602.0" y="234.0" width="128" height="30" rx="9" fill="#F4F5F7"/>
+<text x="666.0" y="253.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">رحلات نقل</text>
+<text x="534.0" y="253.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">سفرات المكاتب</text>
+<rect x="672.0" y="284.0" width="62" height="28" rx="14" fill="#F4F5F7"/>
+<rect x="608.0" y="284.0" width="56" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="522.0" y="284.0" width="78" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="466.0" y="284.0" width="48" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="688.0" y="328.0" width="46" height="50" rx="10" fill="#F4F5F7"/>
+<rect x="633.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="578.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="523.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="468.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<text x="600.0" y="398.0" font-size="10.5" font-weight="500" fill="#F4F5F7" text-anchor="middle" direction="rtl">الوجهة + شريط الأيام</text>
+<rect x="600.0" y="430.0" width="134" height="16" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="433.0" width="84" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="460.0" width="268" height="90" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="654.0" y="476.0" width="62" height="20" rx="6" fill="#9EA4AC"/>
+<rect x="598.0" y="478.0" width="44" height="16" rx="8" fill="#C5C9CF"/>
+<rect x="482.0" y="476.0" width="70" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="482.0" y="500.0" width="50" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="568.0" y="522.0" width="148" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="482.0" y="520.0" width="52" height="11" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="562.0" width="268" height="90" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="654.0" y="578.0" width="62" height="20" rx="6" fill="#9EA4AC"/>
+<rect x="598.0" y="580.0" width="44" height="16" rx="8" fill="#C5C9CF"/>
+<rect x="482.0" y="578.0" width="70" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="482.0" y="602.0" width="50" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="568.0" y="624.0" width="148" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="482.0" y="622.0" width="52" height="11" rx="6" fill="#C5C9CF"/>
+<text x="600.0" y="672.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">النتيجة: الوقت · السعر · التقييم · المقاعد</text>
+<rect x="466.0" y="738.0" width="268" height="48" rx="24" fill="#C5C9CF"/>
+<circle cx="498.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="548.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="598.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="648.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<rect x="674.0" y="744.0" width="52" height="36" rx="18" fill="#F4F5F7"/>
+<text x="600.0" y="732.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">شريط التبويب</text>
+<rect x="82.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="90.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<rect x="346.0" y="186.0" width="30" height="30" rx="9" fill="#C5C9CF"/>
+<rect x="200.0" y="188.0" width="138" height="16" rx="6" fill="#C5C9CF"/>
+<rect x="170.0" y="210.0" width="168" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="364.0" y="230.0" width="12" height="12" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="324.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="302.0" y="230.0" width="12" height="12" rx="3" fill="#9EA4AC" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="262.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="236.0" y="230.0" width="12" height="12" rx="3" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="196.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="170.0" y="230.0" width="12" height="12" rx="3" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="130.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<text x="240.0" y="258.0" font-size="10" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">الدليل: متوفر · اختيارك · محجوز · نساء</text>
+<rect x="130.0" y="268.0" width="220" height="324" rx="40" fill="none" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="304.0" cy="296.0" r="14" fill="#C5C9CF"/>
+<rect x="288.0" y="322.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="322.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="322.0" width="32" height="26" rx="6" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="322.0" width="32" height="26" rx="6" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="355.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="388.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="388.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="388.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="388.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="421.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="454.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="487.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="520.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="520.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="520.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="520.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="288.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="250.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="186.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="148.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<text x="240.0" y="612.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">خريطة المقاعد (2 + ممر + 2)</text>
+<rect x="90.0" y="624.0" width="300" height="176" rx="28" fill="#D3D6DB"/>
+<rect x="106.0" y="638.0" width="268" height="34" rx="10" fill="#C5C9CF"/>
+<rect x="242.0" y="642.0" width="128" height="26" rx="8" fill="#F4F5F7"/>
+<text x="306.0" y="659.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">مسافر وحده</text>
+<text x="174.0" y="659.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="rtl">عائلة</text>
+<rect x="296.0" y="682.0" width="78" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="106.0" y="682.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="322.0" y="696.0" width="52" height="16" rx="6" fill="#9EA4AC"/>
+<rect x="106.0" y="696.0" width="40" height="16" rx="6" fill="#9EA4AC"/>
+<rect x="150.0" y="720.0" width="224" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="106.0" y="740.0" width="268" height="44" rx="12" fill="#9EA4AC"/>
+<text x="240.0" y="767.0" font-size="11" font-weight="600" fill="#F4F5F7" text-anchor="middle" direction="rtl">حجز المقعد (الزر الرئيسي)</text>
+<text x="960.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">1 · الرئيسية</text>
+<text x="960.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">ترحيب ومكافآت ووجهات سريعة ورحلات اليوم</text>
+<text x="600.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">2 · اختيار الرحلة</text>
+<text x="600.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">نوع الرحلة والوجهة واليوم في رأس واحد</text>
+<text x="240.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="rtl">3 · اختيار المقعد</text>
+<text x="240.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="rtl">قاعدة المقاعد تُختار في مكان اختيار المقاعد</text>
+</svg>
+<figcaption>الهيكل الأولي للشاشات الثلاث الأساسية</figcaption></figure><figure class="fig dark en" lang="en"><svg focusable="false" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" xml:lang="en" lang="en" font-family="'Readex Pro', 'Space Grotesk', sans-serif" role="img" aria-label="Bdarbi · lo-fi structure">
+<title>Bdarbi · lo-fi structure</title>
+<defs><marker id="design-system0e-arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker></defs>
+<rect width="1200" height="900" fill="#0A1222"/>
+<text x="48.0" y="44.0" font-size="14" font-weight="600" fill="#3B82F6" text-anchor="start" direction="ltr" unicode-bidi="embed">WIREFRAMES</text>
+<text x="48.0" y="78.0" font-size="30" font-weight="700" fill="#F5F8FF" text-anchor="start" direction="ltr" unicode-bidi="embed">Bdarbi · lo-fi structure</text>
+<text x="48.0" y="110.0" font-size="16" font-weight="400" fill="#7F95BF" text-anchor="start" direction="ltr" unicode-bidi="embed">Reconstructed from the real prototype screens. Greyscale boxes only, RTL as in the app.</text>
+<rect x="1009.4" y="38.5" width="125.27000000000001" height="27" rx="13.5" fill="#0A1222" stroke="#1E3A6E" stroke-width="1.2"/>
+<text x="1072.0" y="56.7" font-size="13" font-weight="400" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Lo-fi structure</text>
+<rect x="82.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="90.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<circle cx="348.0" cy="210.0" r="22" fill="#9EA4AC"/>
+<rect x="218.0" y="196.0" width="104" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="240.0" y="216.0" width="82" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="156.0" y="197.0" width="52" height="26" rx="13" fill="#C5C9CF"/>
+<rect x="106.0" y="194.0" width="34" height="34" rx="10" fill="#C5C9CF"/>
+<rect x="106.0" y="252.0" width="268" height="122" rx="18" fill="#9EA4AC"/>
+<text x="240.0" y="272.0" font-size="11" font-weight="600" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Rewards card</text>
+<rect x="250.0" y="288.0" width="108" height="38" rx="10" fill="#C5C9CF"/>
+<rect x="122.0" y="288.0" width="108" height="38" rx="10" fill="#C5C9CF"/>
+<rect x="122.0" y="346.0" width="236" height="7" rx="4" fill="#C5C9CF"/>
+<rect x="240.0" y="346.0" width="118" height="7" rx="4" fill="#F4F5F7"/>
+<rect x="268.0" y="390.0" width="106" height="14" rx="6" fill="#C5C9CF"/>
+<rect x="106.0" y="392.0" width="52" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="312.0" y="416.0" width="62" height="28" rx="14" fill="#9EA4AC"/>
+<rect x="248.0" y="416.0" width="56" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="162.0" y="416.0" width="78" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="106.0" y="416.0" width="48" height="28" rx="14" fill="#C5C9CF"/>
+<text x="240.0" y="460.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Destination chips</text>
+<rect x="242.0" y="468.0" width="132" height="98" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="302.0" y="482.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="254.0" y="482.0" width="34" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="314.0" y="506.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="254.0" y="512.0" width="50" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="254.0" y="540.0" width="44" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="312.0" y="542.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="106.0" y="468.0" width="132" height="98" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="166.0" y="482.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="118.0" y="482.0" width="34" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="178.0" y="506.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="118.0" y="512.0" width="50" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="118.0" y="540.0" width="44" height="12" rx="6" fill="#C5C9CF"/>
+<rect x="176.0" y="542.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<text x="240.0" y="584.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trip cards · horizontal scroll</text>
+<rect x="278.0" y="596.0" width="96" height="14" rx="6" fill="#C5C9CF"/>
+<rect x="106.0" y="598.0" width="80" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="242.0" y="622.0" width="132" height="84" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="302.0" y="636.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="314.0" y="660.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="106.0" y="622.0" width="132" height="84" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="166.0" y="636.0" width="60" height="10" rx="6" fill="#C5C9CF"/>
+<rect x="178.0" y="660.0" width="48" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="106.0" y="738.0" width="268" height="48" rx="24" fill="#C5C9CF"/>
+<circle cx="138.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="188.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="238.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="288.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<rect x="314.0" y="744.0" width="52" height="36" rx="18" fill="#F4F5F7"/>
+<text x="240.0" y="732.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Tab bar</text>
+<rect x="442.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="450.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<rect x="450.0" y="160.0" width="300" height="252" rx="34" fill="#9EA4AC"/>
+<rect x="706.0" y="188.0" width="30" height="30" rx="9" fill="#C5C9CF"/>
+<rect x="590.0" y="194.0" width="108" height="18" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="191.0" width="86" height="24" rx="12" fill="#C5C9CF"/>
+<rect x="466.0" y="230.0" width="268" height="38" rx="12" fill="#C5C9CF"/>
+<rect x="602.0" y="234.0" width="128" height="30" rx="9" fill="#F4F5F7"/>
+<text x="666.0" y="253.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Transport</text>
+<text x="534.0" y="253.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Office tours</text>
+<rect x="672.0" y="284.0" width="62" height="28" rx="14" fill="#F4F5F7"/>
+<rect x="608.0" y="284.0" width="56" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="522.0" y="284.0" width="78" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="466.0" y="284.0" width="48" height="28" rx="14" fill="#C5C9CF"/>
+<rect x="688.0" y="328.0" width="46" height="50" rx="10" fill="#F4F5F7"/>
+<rect x="633.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="578.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="523.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<rect x="468.0" y="328.0" width="46" height="50" rx="10" fill="#C5C9CF"/>
+<text x="600.0" y="398.0" font-size="10.5" font-weight="500" fill="#F4F5F7" text-anchor="middle" direction="ltr" unicode-bidi="embed">Destination + date strip</text>
+<rect x="600.0" y="430.0" width="134" height="16" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="433.0" width="84" height="9" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="460.0" width="268" height="90" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="654.0" y="476.0" width="62" height="20" rx="6" fill="#9EA4AC"/>
+<rect x="598.0" y="478.0" width="44" height="16" rx="8" fill="#C5C9CF"/>
+<rect x="482.0" y="476.0" width="70" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="482.0" y="500.0" width="50" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="568.0" y="522.0" width="148" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="482.0" y="520.0" width="52" height="11" rx="6" fill="#C5C9CF"/>
+<rect x="466.0" y="562.0" width="268" height="90" rx="14" fill="#F4F5F7" stroke="#C5C9CF" stroke-width="1.2"/>
+<rect x="654.0" y="578.0" width="62" height="20" rx="6" fill="#9EA4AC"/>
+<rect x="598.0" y="580.0" width="44" height="16" rx="8" fill="#C5C9CF"/>
+<rect x="482.0" y="578.0" width="70" height="18" rx="6" fill="#9EA4AC"/>
+<rect x="482.0" y="602.0" width="50" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="568.0" y="624.0" width="148" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="482.0" y="622.0" width="52" height="11" rx="6" fill="#C5C9CF"/>
+<text x="600.0" y="672.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Result: time · price · rating · seats left</text>
+<rect x="466.0" y="738.0" width="268" height="48" rx="24" fill="#C5C9CF"/>
+<circle cx="498.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="548.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="598.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<circle cx="648.0" cy="762.0" r="9" fill="#9EA4AC"/>
+<rect x="674.0" y="744.0" width="52" height="36" rx="18" fill="#F4F5F7"/>
+<text x="600.0" y="732.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Tab bar</text>
+<rect x="802.0" y="152.0" width="316" height="656" rx="42" fill="#2A3140" stroke="#7D848E" stroke-width="1.5"/>
+<rect x="810.0" y="160.0" width="300" height="640" rx="34" fill="#E4E6E9"/>
+<rect x="1066.0" y="186.0" width="30" height="30" rx="9" fill="#C5C9CF"/>
+<rect x="920.0" y="188.0" width="138" height="16" rx="6" fill="#C5C9CF"/>
+<rect x="890.0" y="210.0" width="168" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="1084.0" y="230.0" width="12" height="12" rx="3" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1044.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="1022.0" y="230.0" width="12" height="12" rx="3" fill="#9EA4AC" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="982.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="956.0" y="230.0" width="12" height="12" rx="3" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="916.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<rect x="890.0" y="230.0" width="12" height="12" rx="3" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="850.0" y="233.0" width="36" height="6" rx="6" fill="#C5C9CF"/>
+<text x="960.0" y="258.0" font-size="10" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Legend: free · mine · booked · ladies</text>
+<rect x="850.0" y="268.0" width="220" height="324" rx="40" fill="none" stroke="#7D848E" stroke-width="1.2"/>
+<circle cx="1024.0" cy="296.0" r="14" fill="#C5C9CF"/>
+<rect x="1008.0" y="322.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="322.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="322.0" width="32" height="26" rx="6" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="322.0" width="32" height="26" rx="6" fill="#8A9099" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="355.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="355.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="388.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="388.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="388.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="388.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="421.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="421.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="454.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="454.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="487.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="487.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="520.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="520.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="520.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="520.0" width="32" height="26" rx="6" fill="#C5C9CF" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="1008.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="970.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="906.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<rect x="868.0" y="553.0" width="32" height="26" rx="6" fill="#E4E6E9" stroke="#7D848E" stroke-width="1.2"/>
+<text x="960.0" y="612.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Seat map (2 + aisle + 2)</text>
+<rect x="810.0" y="624.0" width="300" height="176" rx="28" fill="#D3D6DB"/>
+<rect x="826.0" y="638.0" width="268" height="34" rx="10" fill="#C5C9CF"/>
+<rect x="962.0" y="642.0" width="128" height="26" rx="8" fill="#F4F5F7"/>
+<text x="1026.0" y="659.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Solo</text>
+<text x="894.0" y="659.0" font-size="10.5" font-weight="500" fill="#4B515A" text-anchor="middle" direction="ltr" unicode-bidi="embed">Family</text>
+<rect x="1016.0" y="682.0" width="78" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="826.0" y="682.0" width="50" height="8" rx="6" fill="#C5C9CF"/>
+<rect x="1042.0" y="696.0" width="52" height="16" rx="6" fill="#9EA4AC"/>
+<rect x="826.0" y="696.0" width="40" height="16" rx="6" fill="#9EA4AC"/>
+<rect x="870.0" y="720.0" width="224" height="7" rx="6" fill="#C5C9CF"/>
+<rect x="826.0" y="740.0" width="268" height="44" rx="12" fill="#9EA4AC"/>
+<text x="960.0" y="767.0" font-size="11" font-weight="600" fill="#F4F5F7" text-anchor="middle" direction="ltr" unicode-bidi="embed">Book seat (primary CTA)</text>
+<text x="240.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">1 · Home</text>
+<text x="240.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Greeting, rewards, quick routes, today's trips</text>
+<text x="600.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">2 · Choose a trip</text>
+<text x="600.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Trip type, destination and day in one header</text>
+<text x="960.0" y="850.0" font-size="17" font-weight="600" fill="#F5F8FF" text-anchor="middle" direction="ltr" unicode-bidi="embed">3 · Seat selection</text>
+<text x="960.0" y="876.0" font-size="13" font-weight="400" fill="#7F95BF" text-anchor="middle" direction="ltr" unicode-bidi="embed">Seat rule is chosen right where seats are picked</text>
+</svg>
+<figcaption>Lo-fi structure of the three core screens</figcaption></figure></section>
+<section class="cs-sec" id="final" aria-labelledby="final-h"><span class="num" aria-hidden="true">08</span><h2 id="final-h"><span class="ar" lang="ar">الواجهة النهائية</span><span class="en" lang="en">Final UI</span></h2><div class="prose"><p class="ar" lang="ar">شاشات من النموذج التفاعلي.</p><p class="en" lang="en">Screens from the interactive prototype.</p></div><div class="gallery"><figure><a class="zoom phone" href="/assets/projects/bdarbi-1.webp" data-w="780" data-h="1688" data-cap-ar="شاشة الافتتاح" data-cap-en="Splash screen" aria-label="Open full-size image: Splash screen" data-label-ar="افتح الصورة بالحجم الكامل: شاشة الافتتاح" data-label-en="Open full-size image: Splash screen"><div class="dev-phone"><img src="/assets/projects/bdarbi-1-sm.webp" srcset="/assets/projects/bdarbi-1-sm.webp 360w, /assets/projects/bdarbi-1.webp 780w" sizes="(max-width: 700px) 45vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Splash screen" data-alt-ar="شاشة الافتتاح" data-alt-en="Splash screen"></div></a><figcaption><span class="ar" lang="ar">شاشة الافتتاح</span><span class="en" lang="en">Splash screen</span></figcaption></figure><figure><a class="zoom phone" href="/assets/projects/bdarbi-2.webp" data-w="780" data-h="1688" data-cap-ar="الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-cap-en="Home in dark mode: rewards, destinations and today&#x27;s trips" aria-label="Open full-size image: Home in dark mode: rewards, destinations and today&#x27;s trips" data-label-ar="افتح الصورة بالحجم الكامل: الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-label-en="Open full-size image: Home in dark mode: rewards, destinations and today&#x27;s trips"><div class="dev-phone"><img src="/assets/projects/bdarbi-2-sm.webp" srcset="/assets/projects/bdarbi-2-sm.webp 360w, /assets/projects/bdarbi-2.webp 780w" sizes="(max-width: 700px) 45vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Home in dark mode: rewards, destinations and today&#x27;s trips" data-alt-ar="الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم" data-alt-en="Home in dark mode: rewards, destinations and today&#x27;s trips"></div></a><figcaption><span class="ar" lang="ar">الرئيسية بالوضع الداكن: المكافآت والوجهات ورحلات اليوم</span><span class="en" lang="en">Home in dark mode: rewards, destinations and today&#x27;s trips</span></figcaption></figure><figure><a class="zoom phone" href="/assets/projects/bdarbi-3.webp" data-w="780" data-h="1688" data-cap-ar="اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-cap-en="Choose a trip: destination chips, a date strip and results with rating and seats left" aria-label="Open full-size image: Choose a trip: destination chips, a date strip and results with rating and seats left" data-label-ar="افتح الصورة بالحجم الكامل: اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-label-en="Open full-size image: Choose a trip: destination chips, a date strip and results with rating and seats left"><div class="dev-phone"><img src="/assets/projects/bdarbi-3-sm.webp" srcset="/assets/projects/bdarbi-3-sm.webp 360w, /assets/projects/bdarbi-3.webp 780w" sizes="(max-width: 700px) 45vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Choose a trip: destination chips, a date strip and results with rating and seats left" data-alt-ar="اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية" data-alt-en="Choose a trip: destination chips, a date strip and results with rating and seats left"></div></a><figcaption><span class="ar" lang="ar">اختيار الرحلة: شرائح الوجهات وشريط الأيام والنتائج مع التقييم والمقاعد المتبقية</span><span class="en" lang="en">Choose a trip: destination chips, a date strip and results with rating and seats left</span></figcaption></figure><figure><a class="zoom phone" href="/assets/projects/bdarbi-4.webp" data-w="780" data-h="1688" data-cap-ar="اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-cap-en="Seat selection: solo / family switch and ladies&#x27; seats marked" aria-label="Open full-size image: Seat selection: solo / family switch and ladies&#x27; seats marked" data-label-ar="افتح الصورة بالحجم الكامل: اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-label-en="Open full-size image: Seat selection: solo / family switch and ladies&#x27; seats marked"><div class="dev-phone"><img src="/assets/projects/bdarbi-4-sm.webp" srcset="/assets/projects/bdarbi-4-sm.webp 360w, /assets/projects/bdarbi-4.webp 780w" sizes="(max-width: 700px) 45vw, 250px" width="780" height="1688" loading="lazy" decoding="async" alt="Seat selection: solo / family switch and ladies&#x27; seats marked" data-alt-ar="اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة" data-alt-en="Seat selection: solo / family switch and ladies&#x27; seats marked"></div></a><figcaption><span class="ar" lang="ar">اختيار المقعد: التبديل بين مسافر وحده وعائلة، ومقاعد النساء مميّزة</span><span class="en" lang="en">Seat selection: solo / family switch and ladies&#x27; seats marked</span></figcaption></figure></div></section>
+<section class="cs-sec" id="outcome" aria-labelledby="outcome-h"><span class="num" aria-hidden="true">09</span><h2 id="outcome-h"><span class="ar" lang="ar">النتيجة</span><span class="en" lang="en">Outcome</span></h2><div class="prose"><p class="ar" lang="ar">تطبيق المسافر وتطبيق الشركاء جاهزان، والإطلاق قريباً على <bdi dir="ltr">Android</bdi> و <bdi dir="ltr">iOS</bdi>. لم يُطلق المنتج للعامة بعد، لذلك لا توجد أرقام استخدام لعرضها.</p><p class="en" lang="en">The passenger app and the partner app are built and launching soon on Android and iOS. It hasn&#x27;t launched publicly yet, so there are no usage numbers to report.</p></div><div class="outcome"><div class="box"><p class="ar" lang="ar">الحالة: مكتمل البناء، والإطلاق قريباً على <bdi dir="ltr">Android</bdi> و <bdi dir="ltr">iOS</bdi></p><p class="en" lang="en">Status: built, launching soon on Android &amp; iOS</p></div><div class="box"><p class="ar" lang="ar">نموذج تفاعلي كامل للتطبيقين ولوحة الإدارة كان هو المرجع للبناء</p><p class="en" lang="en">A full clickable prototype of both apps and the web admin served as the spec</p></div><div class="box"><p class="ar" lang="ar">ما تعلّمته: تدوين قواعد العمل مبكراً (المقاعد، التقييم، رحلة فعّالة واحدة) وفّر إعادة تصميم لاحقاً</p><p class="en" lang="en">What I learned: writing business rules down early (seats, ratings, one active trip) saved redesigns later</p></div></div></section>
+<section class="cs-sec" id="next" aria-labelledby="next-h"><span class="num" aria-hidden="true">10</span><h2 id="next-h"><span class="ar" lang="ar">الخطوات التالية</span><span class="en" lang="en">Next steps</span></h2><div class="prose"><p class="ar" lang="ar">أكبر نقص الآن هو الأدلة من مستخدمين حقيقيين. هذه أول اختبارات سأجريها.</p><p class="en" lang="en">The biggest gap is evidence from real users. These are the first tests I&#x27;d run.</p></div><div class="prose"><ul class="ar" lang="ar"><li>اختبار قابلية الاستخدام مع 5 مسافرين: البحث واختيار المقعد واختيار وحده / عائلة</li><li>اختبار قابلية الاستخدام مع 5 كباتن: رفع المستمسكات ونشر أول رحلة</li><li>التحقق مما إذا كانت مجموعات الأصدقاء تحتاج وضعاً ثالثاً للمقاعد</li><li>إضافة الدفع الإلكتروني عند التعاقد مع شريك دفع، وتصميم عمولة <bdi dir="ltr">5%</bdi> جاهز</li><li>الفنادق، المرحلة الثانية: طلبات حجز من داخل التطبيق</li></ul><ul class="en" lang="en"><li>Usability test with 5 passengers: search, seat selection and the solo / family choice</li><li>Usability test with 5 captains: document upload and publishing a first trip</li><li>Check whether groups of friends need a third seat mode</li><li>Add electronic payment once a payment partner signs; the 5% commission design is ready</li><li>Hotels phase 2: in-app booking requests</li></ul></div></section>
+
+  <nav class="pn" aria-label="More case studies" data-label-ar="دراسات حالة ثانية" data-label-en="More case studies">
+  <a href="/en/work/koma.html"><small><svg class="back-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="ar" lang="ar">السابق</span><span class="en" lang="en">Previous</span></small><b><span class="ar" lang="ar">كومة</span><span class="en" lang="en">Koma</span></b></a>
+  <a class="nx" href="/en/work/tripgate.html"><small><span class="ar" lang="ar">التالي</span><span class="en" lang="en">Next</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small><b><span class="ar" lang="ar"><bdi dir="ltr">TripGate</bdi></span><span class="en" lang="en">TripGate</span></b></a>
+</nav>
+  </div>
+</div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><img src="/assets/img/logo-glow-76.webp" width="38" height="52" alt="" loading="lazy" decoding="async">
+      <div><b><span class="ar" lang="ar">أبو الحسن علي</span><span class="en" lang="en">Abo Alhussn Ali</span></b><br><span class="ar" lang="ar">آخر تحديث: كانون الأول 2026</span><span class="en" lang="en">Last updated: December 2026</span></div></div>
+    <div class="foot-links">
+      <a class="ext" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V6M6 11l6-6 6 6"/></svg><span class="ar" lang="ar">ارجع لفوك</span><span class="en" lang="en">Back to top</span></a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

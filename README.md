@@ -6,8 +6,8 @@ Live: https://aboalhussnali.vercel.app
 ## Structure
 
 ```
-index.html            home (pre-rendered, AR + EN in the HTML)
-work/*.html           case study pages (pre-rendered)
+index.html            home, Arabic URL (/)          en/index.html        home, English URL (/en)
+work/*.html           case studies, Arabic          en/work/*.html       case studies, English
 assets/site.css       shared styles      assets/site.js   small progressive-enhancement script
 assets/fonts/         self-hosted Readex Pro (Arabic) + Space Grotesk (Latin) subsets
 assets/img/           hero photo (480/720/1080 WebP), logos
@@ -30,7 +30,12 @@ python3 _src/build.py
 
 Content lives in `_src/content.py` (home copy) and the case study JSON (`casestudies.json`, path set in `_src/build.py`).
 Both languages are rendered into every page: elements carry `class="ar" lang="ar"` / `class="en" lang="en"` and CSS shows the one that matches `<html lang>`.
-Without JavaScript the Arabic version is fully visible. `?lang=en` opens the English version and remembers it.
+Every page is written twice: the Arabic URL (`<html lang="ar" dir="rtl">`) and the English URL under `/en/` (`lang="en" dir="ltr"`), each with its own canonical and hreflang alternates, so both languages work without JavaScript.
+The language toggle is a real link to the other URL; with JS it switches instantly, updates the URL and points internal links at that language.
+`?lang=en` / `?lang=ar` redirect to the matching URL (vercel.json redirects without JS, a tiny head script with JS).
+The intro preloader is on the home page only (every load); case pages render instantly.
+Case study images link to the full-size file; site.js turns them into an accessible lightbox (dialog, Escape, arrows, swipe, focus return).
+The degree wording is one constant (`DEGREE` in `_src/content.py`); case-study TL;DRs are in `TLDR` there.
 Latin tokens inside Arabic text (`.NET`, `C#`, `UI/UX`, `@mr_habzbz`, phone numbers) are wrapped in `<bdi dir="ltr">` automatically by the build.
 
 ## Local preview
